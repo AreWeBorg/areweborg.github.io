@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ARE WE BORG? // C64</title>
+  <meta name="description" content="AreWeBorg — a Commodore 64 pixel-art meditation on the modern connected human and the Borg Collective.">
+  <meta name="theme-color" content="#0000AA">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://areweborg.online/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://areweborg.online/">
+  <meta property="og:title" content="ARE WE BORG? // C64">
+  <meta property="og:description" content="A Commodore 64 graphics homepage: the glowing screen, the ocular implant, the cube. Are we Borg?">
+  <meta property="og:image" content="https://areweborg.online/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="AreWeBorg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ARE WE BORG? // C64">
+  <meta name="twitter:description" content="A Commodore 64 pixel-art meditation on assimilation by convenience.">
+  <meta name="twitter:image" content="https://areweborg.online/og.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#stage">Skip to artwork</a>
+
+  <div class="room">
+    <header class="mast">
+      <p class="kicker">COMMODORE 64 · VIC-II · 320×200</p>
+      <h1>ARE WE BORG?</h1>
+    </header>
+
+    <main id="stage" class="stage">
+      <div class="crt" id="crt">
+        <div class="bezel">
+          <div class="border" id="border">
+            <div class="screen-wrap">
+              <canvas id="screen" width="320" height="200" aria-label="Commodore 64 artwork: a human face lit by a smartphone and assimilated by Borg optics"></canvas>
+              <div class="scanlines" id="scanlines" aria-hidden="true"></div>
+              <div class="glow" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="caption" id="caption">The screen is a targeting laser. The feed is a hive.</p>
+
+      <nav class="modes" aria-label="Artwork modes">
+        <button type="button" data-mode="artwork" class="is-on" aria-pressed="true">F1 ARTWORK</button>
+        <button type="button" data-mode="assimilation" aria-pressed="false">F3 ASSIMILATION</button>
+        <button type="button" data-mode="manifesto" aria-pressed="false">F5 MANIFESTO</button>
+        <button type="button" data-mode="monitor" aria-pressed="false">F7 MONITOR</button>
+      </nav>
+
+      <div class="toggles" aria-label="Display and sound">
+        <button type="button" id="btn-sound" aria-pressed="false">SOUND: OFF</button>
+        <button type="button" id="btn-crt" aria-pressed="true">CRT: ON</button>
+        <button type="button" id="btn-border" aria-pressed="true">BORDER: ON</button>
+        <button type="button" id="btn-replay">REPLAY BOOT</button>
+        <button type="button" id="btn-skip">SKIP</button>
+      </div>
+    </main>
+
+    <footer class="foot">
+      <p>AREWEBORG.ONLINE · 16 COLOURS · NO RESISTANCE REQUIRED</p>
+    </footer>
+  </div>
+
+  <noscript>
+    <p class="noscript">This artwork needs JavaScript to draw the C64 framebuffer. The question remains: are we Borg?</p>
+  </noscript>
+
+  <script src="app.js"></script>
+</body>
+</html>

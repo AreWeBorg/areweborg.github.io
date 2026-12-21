@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <rect width="32" height="32" fill="#000000"/>
+  <rect x="2" y="2" width="28" height="28" fill="#0000AA"/>
+  <rect x="4" y="4" width="24" height="24" fill="#000000"/>
+  <!-- face -->
+  <rect x="8" y="8" width="10" height="14" fill="#DD8855"/>
+  <rect x="7" y="10" width="2" height="8" fill="#664400"/>
+  <rect x="9" y="7" width="8" height="3" fill="#333333"/>
+  <rect x="10" y="12" width="2" height="2" fill="#FFFFFF"/>
+  <rect x="11" y="13" width="1" height="1" fill="#000000"/>
+  <!-- borg implant -->
+  <rect x="16" y="11" width="6" height="5" fill="#777777"/>
+  <rect x="18" y="12" width="3" height="3" fill="#00CC55"/>
+  <rect x="19" y="13" width="1" height="1" fill="#AAFF66"/>
+  <rect x="22" y="13" width="6" height="1" fill="#00CC55"/>
+  <!-- phone -->
+  <rect x="20" y="18" width="7" height="10" fill="#333333"/>
+  <rect x="21" y="19" width="5" height="7" fill="#AAFFEE"/>
+  <rect x="22" y="21" width="3" height="1" fill="#0088FF"/>
+  <rect x="22" y="23" width="3" height="1" fill="#00CC55"/>
+</svg>
