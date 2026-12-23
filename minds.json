@@ -41,7 +41,7 @@
       "pingMs": 10.46,
       "root": true,
       "publicIp": false,
-      "tags": ["cpu", "ram", "storage", "net"]
+      "tags": ["storage", "net"]
     },
     {
       "id": "mind03",
@@ -84,7 +84,7 @@
       "pingMs": 1.41,
       "root": true,
       "publicIp": false,
-      "tags": ["cpu", "ram", "gpu", "storage", "iops", "net"]
+      "tags": ["cpu", "gpu", "storage", "net"]
     },
     {
       "id": "mind05",
@@ -105,7 +105,7 @@
       "pingMs": 3.79,
       "root": true,
       "publicIp": false,
-      "tags": ["cpu", "ram", "gpu", "storage", "iops", "net"]
+      "tags": ["cpu", "ram", "gpu", "iops", "net"]
     }
   ]
 }
