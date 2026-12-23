@@ -27,6 +27,7 @@
 </head>
 <body>
   <a class="skip" href="#stage">Skip to artwork</a>
+  <a class="skip skip-hive" href="#hive">Skip to hive table</a>
 
   <div class="room">
     <header class="mast">
@@ -65,6 +66,81 @@
       </div>
     </main>
 
+    <section class="hive" id="hive" aria-labelledby="hive-title">
+      <div class="hive-bezel">
+        <div class="hive-border">
+          <div class="hive-screen">
+            <header class="hive-head">
+              <p class="hive-kicker">HIVEMIND · RESOURCES · BENCHMARKS</p>
+              <h2 id="hive-title">MIND RESOURCES</h2>
+            </header>
+
+            <div class="hive-totals" id="hive-totals" aria-live="polite"></div>
+
+            <div class="hive-bar" id="hive-sort" role="toolbar" aria-label="Sort minds">
+              <span class="hive-label">SORT BY:</span>
+              <button type="button" data-sort="id" data-label="NODE" aria-pressed="true">NODE</button>
+              <button type="button" data-sort="vcpu" data-label="CPU" aria-pressed="false">CPU</button>
+              <button type="button" data-sort="ramGib" data-label="RAM" aria-pressed="false">RAM</button>
+              <button type="button" data-sort="gpu" data-label="GPU" aria-pressed="false">GPU</button>
+              <button type="button" data-sort="storageGb" data-label="STORAGE" aria-pressed="false">STORAGE</button>
+              <button type="button" data-sort="root" data-label="ROOT" aria-pressed="false">ROOT</button>
+              <button type="button" data-sort="publicIp" data-label="PUBLIC IP" aria-pressed="false">PUBLIC IP</button>
+              <button type="button" data-sort="sysbenchEps" data-label="CPU BENCH" aria-pressed="false">CPU BENCH</button>
+              <button type="button" data-sort="fioRand4kReadIops" data-label="IOPS RD" aria-pressed="false">IOPS RD</button>
+              <button type="button" data-sort="fioRand4kWriteIops" data-label="IOPS WR" aria-pressed="false">IOPS WR</button>
+              <button type="button" data-sort="fioSeqReadMBps" data-label="SEQ RD" aria-pressed="false">SEQ RD</button>
+              <button type="button" data-sort="fioSeqWriteMBps" data-label="SEQ WR" aria-pressed="false">SEQ WR</button>
+              <button type="button" data-sort="netDownMbps" data-label="NET DOWN" aria-pressed="false">NET DOWN</button>
+              <button type="button" data-sort="netUpMbps" data-label="NET UP" aria-pressed="false">NET UP</button>
+              <button type="button" data-sort="pingMs" data-label="PING" aria-pressed="false">PING</button>
+            </div>
+
+            <div class="hive-bar hive-filters" id="hive-filters" role="toolbar" aria-label="Filter minds by tag">
+              <span class="hive-label">FILTER:</span>
+              <button type="button" data-filter="all" aria-pressed="true">ALL</button>
+              <button type="button" data-filter="cpu" aria-pressed="false">CPU</button>
+              <button type="button" data-filter="ram" aria-pressed="false">RAM</button>
+              <button type="button" data-filter="gpu" aria-pressed="false">GPU</button>
+              <button type="button" data-filter="storage" aria-pressed="false">STORAGE</button>
+              <button type="button" data-filter="iops" aria-pressed="false">IOPS</button>
+              <button type="button" data-filter="net" aria-pressed="false">NET</button>
+            </div>
+
+            <p class="hive-swipe">SCROLL TABLE FOR MORE COLUMNS</p>
+            <div class="hive-table-wrap">
+              <table class="hive-table" id="hive-table">
+                <caption class="sr-only">HiveMind mind resources and benchmarks</caption>
+                <thead>
+                  <tr>
+                    <th scope="col" data-sort="id" aria-sort="ascending"><button type="button">NODE ▲</button></th>
+                    <th scope="col" data-sort="vcpu" aria-sort="none"><button type="button">CPU</button></th>
+                    <th scope="col" data-sort="ramGib" aria-sort="none"><button type="button">RAM</button></th>
+                    <th scope="col" data-sort="gpu" aria-sort="none"><button type="button">GPU</button></th>
+                    <th scope="col" data-sort="storageGb" aria-sort="none"><button type="button">STORAGE</button></th>
+                    <th scope="col" data-sort="root" aria-sort="none"><button type="button">ROOT</button></th>
+                    <th scope="col" data-sort="publicIp" aria-sort="none"><button type="button">PUBLIC IP</button></th>
+                    <th scope="col" data-sort="sysbenchEps" aria-sort="none"><button type="button">CPU BENCH</button></th>
+                    <th scope="col" data-sort="fioRand4kReadIops" aria-sort="none"><button type="button">IOPS RD</button></th>
+                    <th scope="col" data-sort="fioRand4kWriteIops" aria-sort="none"><button type="button">IOPS WR</button></th>
+                    <th scope="col" data-sort="fioSeqReadMBps" aria-sort="none"><button type="button">SEQ RD</button></th>
+                    <th scope="col" data-sort="fioSeqWriteMBps" aria-sort="none"><button type="button">SEQ WR</button></th>
+                    <th scope="col" data-sort="netDownMbps" aria-sort="none"><button type="button">NET DOWN</button></th>
+                    <th scope="col" data-sort="netUpMbps" aria-sort="none"><button type="button">NET UP</button></th>
+                    <th scope="col" data-sort="pingMs" aria-sort="none"><button type="button">PING</button></th>
+                  </tr>
+                </thead>
+                <tbody id="hive-body"></tbody>
+              </table>
+            </div>
+
+            <p class="hive-status" id="hive-status">LOADING MINDS FROM DEVICE 8.</p>
+            <p class="hive-note">PENDING BENCHMARKS SHOW AS —. UPDATE MINDS.JSON AFTER EACH RUN.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <footer class="foot">
       <p>AREWEBORG.ONLINE · 16 COLOURS · NO RESISTANCE REQUIRED</p>
     </footer>
@@ -75,5 +151,6 @@
   </noscript>
 
   <script src="app.js"></script>
+  <script src="minds.js"></script>
 </body>
 </html>
