@@ -372,7 +372,7 @@ button[aria-pressed="true"] {
 
 .hive-table {
   width: 100%;
-  min-width: 78rem;
+  min-width: 84rem;
   border-collapse: separate;
   border-spacing: 0;
   font-size: clamp(0.68rem, 2.1vw, 0.8rem);
@@ -458,6 +458,17 @@ button[aria-pressed="true"] {
   color: var(--cyan);
   font-weight: 700;
   letter-spacing: 0.08em;
+}
+
+.hive-table td[data-col="gpu"] {
+  min-width: 14.8rem;
+  letter-spacing: 0.02em;
+}
+
+.hive-table td.is-gpu {
+  white-space: pre;
+  line-height: 1.25;
+  vertical-align: middle;
 }
 
 .hive-table td.is-pending {
@@ -561,6 +572,19 @@ button[aria-pressed="true"] {
   .hive-bar button,
   .hive-table th button {
     min-height: 2.55rem;
+  }
+
+  .hive-table th:first-child,
+  .hive-table td:first-child {
+    min-width: 4.8rem;
+  }
+
+  .hive-table td[data-col="gpu"] {
+    min-width: 9.6rem;
+  }
+
+  .hive-table td.is-gpu {
+    white-space: pre-line;
   }
 
 }
