@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "minds": [
+    {
+      "id": "mind01",
+      "vcpu": 2,
+      "ram_gib": 7.8,
+      "gpu": null,
+      "storage_gb": 31.3,
+      "cpu_bench": null,
+      "iops": null,
+      "net_down_mbps": 24576,
+      "net_up_mbps": 11929,
+      "ping_ms": 0.75,
+      "tags": ["cpu", "net"]
+    },
+    {
+      "id": "mind02",
+      "vcpu": 2,
+      "ram_gib": 7.8,
+      "gpu": null,
+      "storage_gb": 118.8,
+      "cpu_bench": null,
+      "iops": null,
+      "net_down_mbps": 13396,
+      "net_up_mbps": 3803,
+      "ping_ms": 10.46,
+      "tags": ["cpu", "ram", "storage", "net"]
+    },
+    {
+      "id": "mind03",
+      "vcpu": 4,
+      "ram_gib": 15.3,
+      "gpu": null,
+      "storage_gb": 386.4,
+      "cpu_bench": null,
+      "iops": null,
+      "net_down_mbps": 5799,
+      "net_up_mbps": 4783,
+      "ping_ms": 1.25,
+      "tags": ["cpu", "ram", "storage", "net"]
+    },
+    {
+      "id": "mind04",
+      "vcpu": 2,
+      "ram_gib": 2.0,
+      "gpu": null,
+      "storage_gb": 512.0,
+      "cpu_bench": null,
+      "iops": null,
+      "net_down_mbps": null,
+      "net_up_mbps": null,
+      "ping_ms": null,
+      "tags": ["storage"]
+    }
+  ]
+}

@@ -27,6 +27,7 @@
 </head>
 <body>
   <a class="skip" href="#stage">Skip to artwork</a>
+  <a class="skip skip-hive" href="#hive">Skip to hive table</a>
 
   <div class="room">
     <header class="mast">
@@ -65,6 +66,71 @@
       </div>
     </main>
 
+    <section class="hive" id="hive" aria-labelledby="hive-title">
+      <div class="hive-bezel">
+        <div class="hive-border">
+          <div class="hive-screen">
+            <header class="hive-head">
+              <p class="hive-kicker">HIVEMIND · RESOURCES · BENCHMARKS</p>
+              <h2 id="hive-title">MIND RESOURCES</h2>
+            </header>
+
+            <div class="hive-totals" id="hive-totals" aria-live="polite"></div>
+
+            <div class="hive-bar" id="hive-sort" role="toolbar" aria-label="Sort minds">
+              <span class="hive-label">SORT BY:</span>
+              <button type="button" data-sort="id" data-label="NODE" aria-pressed="true">NODE</button>
+              <button type="button" data-sort="vcpu" data-label="CPU" aria-pressed="false">CPU</button>
+              <button type="button" data-sort="ram_gib" data-label="RAM" aria-pressed="false">RAM</button>
+              <button type="button" data-sort="gpu" data-label="GPU" aria-pressed="false">GPU</button>
+              <button type="button" data-sort="storage_gb" data-label="STORAGE" aria-pressed="false">STORAGE</button>
+              <button type="button" data-sort="cpu_bench" data-label="CPU BENCH" aria-pressed="false">CPU BENCH</button>
+              <button type="button" data-sort="iops" data-label="IOPS" aria-pressed="false">IOPS</button>
+              <button type="button" data-sort="net_down_mbps" data-label="NET DOWN" aria-pressed="false">NET DOWN</button>
+              <button type="button" data-sort="net_up_mbps" data-label="NET UP" aria-pressed="false">NET UP</button>
+              <button type="button" data-sort="ping_ms" data-label="PING" aria-pressed="false">PING</button>
+            </div>
+
+            <div class="hive-bar hive-filters" id="hive-filters" role="toolbar" aria-label="Filter minds by tag">
+              <span class="hive-label">FILTER:</span>
+              <button type="button" data-filter="all" aria-pressed="true">ALL</button>
+              <button type="button" data-filter="cpu" aria-pressed="false">CPU</button>
+              <button type="button" data-filter="ram" aria-pressed="false">RAM</button>
+              <button type="button" data-filter="gpu" aria-pressed="false">GPU</button>
+              <button type="button" data-filter="storage" aria-pressed="false">STORAGE</button>
+              <button type="button" data-filter="iops" aria-pressed="false">IOPS</button>
+              <button type="button" data-filter="net" aria-pressed="false">NET</button>
+            </div>
+
+            <p class="hive-swipe">SWIPE TABLE FOR MORE COLUMNS</p>
+            <div class="hive-table-wrap">
+              <table class="hive-table" id="hive-table">
+                <caption class="sr-only">HiveMind mind resources and benchmarks</caption>
+                <thead>
+                  <tr>
+                    <th scope="col" data-sort="id" aria-sort="ascending"><button type="button">NODE ▲</button></th>
+                    <th scope="col" data-sort="vcpu" aria-sort="none"><button type="button">CPU</button></th>
+                    <th scope="col" data-sort="ram_gib" aria-sort="none"><button type="button">RAM</button></th>
+                    <th scope="col" data-sort="gpu" aria-sort="none"><button type="button">GPU</button></th>
+                    <th scope="col" data-sort="storage_gb" aria-sort="none"><button type="button">STORAGE</button></th>
+                    <th scope="col" data-sort="cpu_bench" aria-sort="none"><button type="button">CPU BENCH</button></th>
+                    <th scope="col" data-sort="iops" aria-sort="none"><button type="button">IOPS</button></th>
+                    <th scope="col" data-sort="net_down_mbps" aria-sort="none"><button type="button">NET DOWN</button></th>
+                    <th scope="col" data-sort="net_up_mbps" aria-sort="none"><button type="button">NET UP</button></th>
+                    <th scope="col" data-sort="ping_ms" aria-sort="none"><button type="button">PING</button></th>
+                  </tr>
+                </thead>
+                <tbody id="hive-body"></tbody>
+              </table>
+            </div>
+
+            <p class="hive-status" id="hive-status">LOADING MINDS FROM DEVICE 8.</p>
+            <p class="hive-note">PENDING BENCHMARKS SHOW AS —. UPDATE MINDS.JSON AFTER EACH RUN.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <footer class="foot">
       <p>AREWEBORG.ONLINE · 16 COLOURS · NO RESISTANCE REQUIRED</p>
     </footer>
@@ -75,5 +141,6 @@
   </noscript>
 
   <script src="app.js"></script>
+  <script src="minds.js"></script>
 </body>
 </html>
