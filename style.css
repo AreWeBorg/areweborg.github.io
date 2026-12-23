@@ -373,7 +373,8 @@ button[aria-pressed="true"] {
 .hive-table {
   width: 100%;
   min-width: 78rem;
-  border-collapse: collapse;
+  border-collapse: separate;
+  border-spacing: 0;
   font-size: clamp(0.68rem, 2.1vw, 0.8rem);
   letter-spacing: 0.03em;
 }
@@ -409,11 +410,14 @@ button[aria-pressed="true"] {
   text-align: left;
   position: sticky;
   left: 0;
-  z-index: 1;
+  z-index: 2;
+  min-width: 5.6rem;
+  overflow: hidden;
+  box-shadow: 2px 0 0 #000088;
 }
 
 .hive-table th:first-child {
-  z-index: 3;
+  z-index: 4;
 }
 
 .hive-table th:first-child button {
@@ -438,6 +442,7 @@ button[aria-pressed="true"] {
 
 .hive-table tbody tr:nth-child(even) td:first-child {
   background: #000077;
+  box-shadow: 2px 0 0 #000077;
 }
 
 .hive-table tbody tr:hover td {
@@ -446,6 +451,7 @@ button[aria-pressed="true"] {
 
 .hive-table tbody tr:hover td:first-child {
   background: #0011aa;
+  box-shadow: 2px 0 0 #0011aa;
 }
 
 .hive-table td.is-node {
