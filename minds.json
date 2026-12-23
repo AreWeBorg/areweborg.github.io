@@ -20,7 +20,7 @@
       "pingMs": 0.75,
       "root": true,
       "publicIp": false,
-      "tags": ["cpu", "net"]
+      "tags": ["net"]
     },
     {
       "id": "mind02",
