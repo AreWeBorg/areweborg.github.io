@@ -6,7 +6,7 @@
     { key: "id", label: "NODE", type: "text" },
     { key: "vcpu", label: "CPU", type: "num", unit: "" },
     { key: "ramGib", label: "RAM", type: "num", unit: " GiB" },
-    { key: "gpu", label: "GPU", type: "num", unit: "" },
+    { key: "gpu", label: "GPU", type: "gpu", unit: "" },
     { key: "storageGb", label: "STORAGE", type: "num", unit: " GB" },
     { key: "root", label: "ROOT", type: "bool" },
     { key: "publicIp", label: "PUBLIC IP", type: "bool" },
@@ -52,23 +52,47 @@
     return String(value);
   }
 
+  function formatGpu(mind) {
+    const vram = mind.gpu;
+    const fp16 = mind.gpuFp16Tflops;
+    const bw = mind.gpuVramBwGBps;
+    if (isPending(vram) && isPending(fp16) && isPending(bw)) return PENDING;
+    const parts = [];
+    if (!isPending(vram)) parts.push(String(vram).replace(/(\d+)\s*[x×]\s*/i, "$1× "));
+    const bench = [];
+    if (!isPending(fp16)) bench.push(formatNumber(fp16) + " TFLOPS");
+    if (!isPending(bw)) bench.push(formatNumber(bw) + " GB/s");
+    if (bench.length) parts.push(bench.join(" · "));
+    return parts.join("\n") || PENDING;
+  }
+
+  function sortValue(mind, col) {
+    if (col.type === "gpu") return mind.gpuFp16Tflops;
+    return mind[col.key];
+  }
+
   function formatCell(mind, col) {
     const value = mind[col.key];
     if (col.key === "id") return String(value || "").toUpperCase();
+    if (col.type === "gpu") return formatGpu(mind);
     if (col.type === "bool") {
       const flag = asBool(value);
       if (flag == null) return PENDING;
       return flag ? "YES" : "NO";
     }
     if (isPending(value)) return PENDING;
-    if (col.type === "num") return formatNumber(value) + (col.unit || "");
+    if (col.type === "num") {
+      const text = formatNumber(value) + (col.unit || "");
+      if (col.key === "fioSeqWriteMBps" && mind.fioSeqWriteCached) return text + "*";
+      return text;
+    }
     return String(value);
   }
 
   function compareMinds(a, b) {
     const col = COLS.find((c) => c.key === view.sortKey) || COLS[0];
-    const av = a[col.key];
-    const bv = b[col.key];
+    const av = sortValue(a, col);
+    const bv = sortValue(b, col);
     const aPend = col.key !== "id" && (col.type === "bool" ? asBool(av) == null : isPending(av));
     const bPend = col.key !== "id" && (col.type === "bool" ? asBool(bv) == null : isPending(bv));
     if (aPend && bPend) return String(a.id).localeCompare(String(b.id));
@@ -78,7 +102,7 @@
     let cmp = 0;
     if (col.type === "bool") {
       cmp = Number(asBool(av)) - Number(asBool(bv));
-    } else if (col.type === "num") {
+    } else if (col.type === "num" || col.type === "gpu") {
       cmp = Number(av) - Number(bv);
     } else {
       cmp = String(av).localeCompare(String(bv), undefined, { numeric: true, sensitivity: "base" });
@@ -206,6 +230,7 @@
         td.textContent = text;
         if (text === PENDING) td.classList.add("is-pending");
         if (col.key === "id") td.classList.add("is-node");
+        if (col.type === "gpu" && text !== PENDING) td.classList.add("is-gpu");
         if (text === "YES") td.classList.add("is-yes");
         if (text === "NO") td.classList.add("is-no");
         tr.append(td);
