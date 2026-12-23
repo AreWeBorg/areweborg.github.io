@@ -5,14 +5,19 @@
   const COLS = [
     { key: "id", label: "NODE", type: "text" },
     { key: "vcpu", label: "CPU", type: "num", unit: "" },
-    { key: "ram_gib", label: "RAM", type: "num", unit: " GiB" },
+    { key: "ramGib", label: "RAM", type: "num", unit: " GiB" },
     { key: "gpu", label: "GPU", type: "num", unit: "" },
-    { key: "storage_gb", label: "STORAGE", type: "num", unit: " GB" },
-    { key: "cpu_bench", label: "CPU BENCH", type: "num", unit: "" },
-    { key: "iops", label: "IOPS", type: "num", unit: "" },
-    { key: "net_down_mbps", label: "NET DOWN", type: "num", unit: " Mbps" },
-    { key: "net_up_mbps", label: "NET UP", type: "num", unit: " Mbps" },
-    { key: "ping_ms", label: "PING", type: "num", unit: " ms" },
+    { key: "storageGb", label: "STORAGE", type: "num", unit: " GB" },
+    { key: "root", label: "ROOT", type: "bool" },
+    { key: "publicIp", label: "PUBLIC IP", type: "bool" },
+    { key: "sysbenchEps", label: "CPU BENCH", type: "num", unit: "" },
+    { key: "fioRand4kReadIops", label: "IOPS RD", type: "num", unit: "" },
+    { key: "fioRand4kWriteIops", label: "IOPS WR", type: "num", unit: "" },
+    { key: "fioSeqReadMBps", label: "SEQ RD", type: "num", unit: " MB/s" },
+    { key: "fioSeqWriteMBps", label: "SEQ WR", type: "num", unit: " MB/s" },
+    { key: "netDownMbps", label: "NET DOWN", type: "num", unit: " Mbps" },
+    { key: "netUpMbps", label: "NET UP", type: "num", unit: " Mbps" },
+    { key: "pingMs", label: "PING", type: "num", unit: " ms" },
   ];
   const SORT_KEYS = COLS.map((c) => c.key);
   const FILTERS = ["all", "cpu", "ram", "gpu", "storage", "iops", "net"];
@@ -35,6 +40,12 @@
     return value == null || value === "" || value === PENDING;
   }
 
+  function asBool(value) {
+    if (value === true || value === 1 || value === "true" || value === "YES" || value === "yes") return true;
+    if (value === false || value === 0 || value === "false" || value === "NO" || value === "no") return false;
+    return null;
+  }
+
   function formatNumber(value) {
     if (typeof value !== "number" || !Number.isFinite(value)) return String(value);
     if (Number.isInteger(value)) return String(value);
@@ -44,6 +55,11 @@
   function formatCell(mind, col) {
     const value = mind[col.key];
     if (col.key === "id") return String(value || "").toUpperCase();
+    if (col.type === "bool") {
+      const flag = asBool(value);
+      if (flag == null) return PENDING;
+      return flag ? "YES" : "NO";
+    }
     if (isPending(value)) return PENDING;
     if (col.type === "num") return formatNumber(value) + (col.unit || "");
     return String(value);
@@ -53,14 +69,16 @@
     const col = COLS.find((c) => c.key === view.sortKey) || COLS[0];
     const av = a[col.key];
     const bv = b[col.key];
-    const aPend = col.key !== "id" && isPending(av);
-    const bPend = col.key !== "id" && isPending(bv);
+    const aPend = col.key !== "id" && (col.type === "bool" ? asBool(av) == null : isPending(av));
+    const bPend = col.key !== "id" && (col.type === "bool" ? asBool(bv) == null : isPending(bv));
     if (aPend && bPend) return String(a.id).localeCompare(String(b.id));
     if (aPend) return 1;
     if (bPend) return -1;
 
     let cmp = 0;
-    if (col.type === "num") {
+    if (col.type === "bool") {
+      cmp = Number(asBool(av)) - Number(asBool(bv));
+    } else if (col.type === "num") {
       cmp = Number(av) - Number(bv);
     } else {
       cmp = String(av).localeCompare(String(bv), undefined, { numeric: true, sensitivity: "base" });
@@ -95,8 +113,8 @@
     const all = view.minds;
     const shown = visibleMinds();
     const vcpu = sumField(all, "vcpu");
-    const ram = sumField(all, "ram_gib");
-    const storage = sumField(all, "storage_gb");
+    const ram = sumField(all, "ramGib");
+    const storage = sumField(all, "storageGb");
     totalsEl.innerHTML = "";
     const items = [
       ["MINDS", String(all.length)],
@@ -188,6 +206,8 @@
         td.textContent = text;
         if (text === PENDING) td.classList.add("is-pending");
         if (col.key === "id") td.classList.add("is-node");
+        if (text === "YES") td.classList.add("is-yes");
+        if (text === "NO") td.classList.add("is-no");
         tr.append(td);
       }
       bodyEl.append(tr);

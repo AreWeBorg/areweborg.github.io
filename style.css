@@ -242,7 +242,7 @@ button[aria-pressed="true"] {
 }
 
 .hive {
-  width: min(100%, 1100px);
+  width: min(100%, 1180px);
   margin: 1rem 0 0;
 }
 
@@ -355,7 +355,7 @@ button[aria-pressed="true"] {
 }
 
 .hive-swipe {
-  display: none;
+  display: block;
   margin: 0 0 0.4rem;
   text-align: center;
   color: var(--cyan);
@@ -372,7 +372,7 @@ button[aria-pressed="true"] {
 
 .hive-table {
   width: 100%;
-  min-width: 52rem;
+  min-width: 78rem;
   border-collapse: collapse;
   font-size: clamp(0.68rem, 2.1vw, 0.8rem);
   letter-spacing: 0.03em;
@@ -456,6 +456,15 @@ button[aria-pressed="true"] {
 
 .hive-table td.is-pending {
   color: var(--grey);
+}
+
+.hive-table td.is-yes {
+  color: var(--lgreen);
+  font-weight: 700;
+}
+
+.hive-table td.is-no {
+  color: var(--yellow);
 }
 
 .hive-empty {
@@ -548,9 +557,6 @@ button[aria-pressed="true"] {
     min-height: 2.55rem;
   }
 
-  .hive-swipe {
-    display: block;
-  }
 }
 
 @media (orientation: landscape) and (max-height: 520px) {
