@@ -42,7 +42,7 @@
       "pingMs": 10.46,
       "root": true,
       "publicIp": false,
-      "online": false,
+      "online": true,
       "tags": ["net"]
     },
     {
