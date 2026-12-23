@@ -4,6 +4,7 @@
   const PENDING = "\u2014";
   const COLS = [
     { key: "id", label: "NODE", type: "text" },
+    { key: "online", label: "STATUS", type: "bool", labels: ["ONLINE", "OFFLINE"] },
     { key: "vcpu", label: "CPU", type: "num", unit: "" },
     { key: "ramGib", label: "RAM", type: "num", unit: " GiB" },
     { key: "gpu", label: "GPU", type: "gpu", unit: "" },
@@ -78,7 +79,8 @@
     if (col.type === "bool") {
       const flag = asBool(value);
       if (flag == null) return PENDING;
-      return flag ? "YES" : "NO";
+      const labels = col.labels || ["YES", "NO"];
+      return flag ? labels[0] : labels[1];
     }
     if (isPending(value)) return PENDING;
     if (col.type === "num") {
@@ -139,9 +141,12 @@
     const vcpu = sumField(all, "vcpu");
     const ram = sumField(all, "ramGib");
     const storage = sumField(all, "storageGb");
+    const known = all.filter((m) => asBool(m.online) != null);
+    const online = known.filter((m) => asBool(m.online)).length;
     totalsEl.innerHTML = "";
     const items = [
       ["MINDS", String(all.length)],
+      ["ONLINE", known.length ? online + "/" + all.length : PENDING],
       ["VCPU", String(vcpu)],
       ["RAM", formatTotal(ram, 1) + " GiB"],
       ["STORAGE", formatTotal(storage, 1) + " GB"],
@@ -231,8 +236,10 @@
         if (text === PENDING) td.classList.add("is-pending");
         if (col.key === "id") td.classList.add("is-node");
         if (col.type === "gpu" && text !== PENDING) td.classList.add("is-gpu");
-        if (text === "YES") td.classList.add("is-yes");
+        if (text === "YES" || text === "ONLINE") td.classList.add("is-yes");
         if (text === "NO") td.classList.add("is-no");
+        if (text === "ONLINE") td.classList.add("is-online");
+        if (text === "OFFLINE") td.classList.add("is-offline");
         tr.append(td);
       }
       bodyEl.append(tr);

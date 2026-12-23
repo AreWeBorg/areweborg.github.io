@@ -291,7 +291,7 @@ button[aria-pressed="true"] {
 
 .hive-totals {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 0.35rem;
   margin: 0 0 0.7rem;
 }
@@ -484,6 +484,17 @@ button[aria-pressed="true"] {
   color: var(--yellow);
 }
 
+.hive-table td.is-online {
+  color: var(--lgreen);
+  font-weight: 700;
+  text-shadow: 0 0 8px rgba(170, 255, 102, 0.45);
+}
+
+.hive-table td.is-offline {
+  color: var(--lred);
+  font-weight: 700;
+}
+
 .hive-empty {
   text-align: center !important;
   color: var(--yellow);
@@ -563,10 +574,6 @@ button[aria-pressed="true"] {
 
   .hive-totals {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .hive-totals .hive-total:last-child {
-    grid-column: 1 / -1;
   }
 
   .hive-bar button,
