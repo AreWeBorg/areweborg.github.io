@@ -20,7 +20,7 @@
       "pingMs": 0.75,
       "root": true,
       "publicIp": false,
-      "online": false,
+      "online": true,
       "tags": ["net"]
     },
     {
@@ -42,7 +42,7 @@
       "pingMs": 10.46,
       "root": true,
       "publicIp": false,
-      "online": false,
+      "online": true,
       "tags": ["net"]
     },
     {
@@ -87,7 +87,7 @@
       "pingMs": 1.41,
       "root": true,
       "publicIp": false,
-      "online": false,
+      "online": true,
       "tags": ["cpu", "gpu", "net"]
     },
     {
