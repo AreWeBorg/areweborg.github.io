@@ -64,7 +64,7 @@
       "pingMs": 1.25,
       "root": true,
       "publicIp": false,
-      "online": true,
+      "online": false,
       "tags": ["cpu", "ram", "iops", "net"]
     },
     {
