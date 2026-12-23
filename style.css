@@ -372,7 +372,7 @@ button[aria-pressed="true"] {
 
 .hive-table {
   width: 100%;
-  min-width: 82rem;
+  min-width: 84rem;
   border-collapse: separate;
   border-spacing: 0;
   font-size: clamp(0.68rem, 2.1vw, 0.8rem);
@@ -461,12 +461,12 @@ button[aria-pressed="true"] {
 }
 
 .hive-table td[data-col="gpu"] {
-  min-width: 11.2rem;
+  min-width: 14.8rem;
   letter-spacing: 0.02em;
 }
 
 .hive-table td.is-gpu {
-  white-space: pre-line;
+  white-space: pre;
   line-height: 1.25;
   vertical-align: middle;
 }
@@ -581,6 +581,10 @@ button[aria-pressed="true"] {
 
   .hive-table td[data-col="gpu"] {
     min-width: 9.6rem;
+  }
+
+  .hive-table td.is-gpu {
+    white-space: pre-line;
   }
 
 }
