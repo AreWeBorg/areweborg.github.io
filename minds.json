@@ -1,5 +1,5 @@
 {
-  "schema": 3,
+  "schema": 4,
   "minds": [
     {
       "id": "mind01",
@@ -20,6 +20,7 @@
       "pingMs": 0.75,
       "root": true,
       "publicIp": false,
+      "online": false,
       "tags": ["net"]
     },
     {
@@ -41,6 +42,7 @@
       "pingMs": 10.46,
       "root": true,
       "publicIp": false,
+      "online": false,
       "tags": ["net"]
     },
     {
@@ -62,6 +64,7 @@
       "pingMs": 1.25,
       "root": true,
       "publicIp": false,
+      "online": true,
       "tags": ["cpu", "ram", "iops", "net"]
     },
     {
@@ -84,6 +87,7 @@
       "pingMs": 1.41,
       "root": true,
       "publicIp": false,
+      "online": false,
       "tags": ["cpu", "gpu", "net"]
     },
     {
@@ -105,6 +109,7 @@
       "pingMs": 3.79,
       "root": true,
       "publicIp": false,
+      "online": false,
       "tags": ["cpu", "ram", "gpu", "iops", "net"]
     }
   ]
