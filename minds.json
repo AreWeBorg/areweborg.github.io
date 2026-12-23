@@ -109,7 +109,7 @@
       "pingMs": 3.79,
       "root": true,
       "publicIp": false,
-      "online": false,
+      "online": true,
       "tags": ["cpu", "ram", "gpu", "iops", "net"]
     }
   ]
