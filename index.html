@@ -27,6 +27,7 @@
 </head>
 <body>
   <a class="skip" href="#stage">Skip to artwork</a>
+  <a class="skip skip-hubs" href="#hubs">Skip to hub map</a>
   <a class="skip skip-hive" href="#hive">Skip to hive table</a>
 
   <div class="room">
@@ -65,6 +66,61 @@
         <button type="button" id="btn-skip">SKIP</button>
       </div>
     </main>
+
+    <section class="hive hubmap" id="hubs" aria-labelledby="hubs-title">
+      <div class="hive-bezel">
+        <div class="hive-border">
+          <div class="hive-screen">
+            <header class="hive-head">
+              <p class="hive-kicker">HIVEMIND · GLOBAL MESH · OOKLA SPEEDTEST</p>
+              <h2 id="hubs-title">HUB WORLD MAP</h2>
+            </header>
+
+            <div class="hub-totals" id="hub-totals" aria-live="polite"></div>
+
+            <div class="hive-bar hub-view-bar" id="hub-view-bar" role="toolbar" aria-label="Map region zoom">
+              <span class="hive-label">VIEW:</span>
+              <button type="button" data-view="world" class="is-on" aria-pressed="true">WORLD</button>
+              <button type="button" data-view="europe" aria-pressed="false">EUROPE ZOOM</button>
+              <span class="hub-legend" aria-hidden="true">
+                <span class="hub-dot hub-dot-on"></span>ONLINE
+                <span class="hub-dot hub-dot-off"></span>OFFLINE
+              </span>
+            </div>
+
+            <div class="hub-map-wrap">
+              <svg id="hub-map-svg" class="hub-map-svg" viewBox="0 0 720 340" role="img" aria-label="Commodore 64 world map of HiveMind hubs"></svg>
+            </div>
+
+            <div class="hub-card" id="hub-card" aria-live="polite">
+              <p class="hub-card-empty">LOADING HUB TELEMETRY...</p>
+            </div>
+
+            <p class="hive-swipe">TAP A HUB ON THE MAP OR TABLE · SCROLL FOR MORE COLUMNS</p>
+            <div class="hive-table-wrap">
+              <table class="hive-table hub-table" id="hub-table">
+                <caption class="sr-only">HiveMind hubs, locations, providers, and official Ookla Speedtest results</caption>
+                <thead>
+                  <tr>
+                    <th scope="col" data-sort="name" data-label="HUB" aria-sort="ascending"><button type="button" class="is-on">HUB ▲</button></th>
+                    <th scope="col" data-sort="online" data-label="STATUS" aria-sort="none"><button type="button">STATUS</button></th>
+                    <th scope="col" data-sort="city" data-label="LOCATION" aria-sort="none"><button type="button">LOCATION</button></th>
+                    <th scope="col" data-sort="provider" data-label="PROVIDER" aria-sort="none"><button type="button">PROVIDER</button></th>
+                    <th scope="col" data-sort="down" data-label="DOWN (Mbps)" aria-sort="none"><button type="button">DOWN (Mbps)</button></th>
+                    <th scope="col" data-sort="up" data-label="UP (Mbps)" aria-sort="none"><button type="button">UP (Mbps)</button></th>
+                    <th scope="col" data-sort="ping" data-label="PING (ms)" aria-sort="none"><button type="button">PING (ms)</button></th>
+                  </tr>
+                </thead>
+                <tbody id="hub-body"></tbody>
+              </table>
+            </div>
+
+            <p class="hive-status" id="hub-status">LOADING HUBS FROM DEVICE 8.</p>
+            <p class="hive-note">OFFICIAL OOKLA SPEEDTEST CLI RESULTS. ANONYMIZED TELEMETRY — NO IP ADDRESSES PUBLISHED.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <section class="hive" id="hive" aria-labelledby="hive-title">
       <div class="hive-bezel">
@@ -168,6 +224,7 @@
   </noscript>
 
   <script src="app.js"></script>
+  <script src="hubs.js"></script>
   <script src="minds.js"></script>
 </body>
 </html>
