@@ -8,7 +8,7 @@
     "total_ram_gib": 64.2,
     "total_gpus": 3,
     "total_storage_gb": 1107.3,
-    "generated_at": "2026-12-24T17:02:02Z"
+    "generated_at": "2026-12-24T17:16:18Z"
   },
   "minds": [
     {
@@ -120,7 +120,7 @@
       "root": true,
       "publicIp": false,
       "online": false,
-      "tags": ["cpu", "ram", "gpu", "iops", "net"]
+      "tags": ["ram", "gpu", "iops", "net"]
     }
   ]
 }
