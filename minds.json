@@ -1,14 +1,14 @@
 {
   "schema": 5,
   "summary": {
-    "total": 5,
-    "online": 0,
+    "total": 6,
+    "online": 1,
     "offline": 5,
-    "total_vcpus": 14,
-    "total_ram_gib": 64.2,
+    "total_vcpus": 16,
+    "total_ram_gib": 72.0,
     "total_gpus": 3,
-    "total_storage_gb": 1107.3,
-    "generated_at": "2026-12-24T17:16:18Z"
+    "total_storage_gb": 1138.6,
+    "generated_at": "2026-12-24T18:06:14Z"
   },
   "minds": [
     {
@@ -121,6 +121,28 @@
       "publicIp": false,
       "online": false,
       "tags": ["ram", "gpu", "iops", "net"]
+    },
+    {
+      "id": "mind06",
+      "vcpu": 2,
+      "ramGib": 7.8,
+      "gpu": null,
+      "gpuFp16Tflops": null,
+      "gpuFp32Tflops": null,
+      "gpuVramBwGBps": null,
+      "storageGb": 31.3,
+      "sysbenchEps": 4062,
+      "fioRand4kReadIops": 6428,
+      "fioRand4kWriteIops": 9035,
+      "fioSeqReadMBps": 201.7,
+      "fioSeqWriteMBps": 201.5,
+      "netDownMbps": 901,
+      "netUpMbps": 682,
+      "pingMs": 1.46,
+      "root": true,
+      "publicIp": true,
+      "online": true,
+      "tags": ["net"]
     }
   ]
 }
