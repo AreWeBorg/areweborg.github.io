@@ -501,6 +501,50 @@ button[aria-pressed="true"] {
   padding: 0.9rem 0.5rem !important;
 }
 
+.hive-search-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.hive-search {
+  min-height: 2.4rem;
+  width: 11rem;
+  padding: 0.35rem 0.5rem;
+  border: 2px solid var(--cyan);
+  background: #000066;
+  color: var(--yellow);
+  font: inherit;
+  font-size: clamp(0.64rem, 2.1vw, 0.76rem);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hive-search::placeholder {
+  color: rgba(170, 255, 238, 0.5);
+}
+
+.hive-search:focus {
+  outline: 2px solid var(--yellow);
+  outline-offset: 1px;
+}
+
+.hive-pager {
+  margin: 0.6rem 0 0;
+}
+
+.hive-pager button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.hive-page-info {
+  color: var(--yellow);
+  font-size: clamp(0.64rem, 2.1vw, 0.76rem);
+  letter-spacing: 0.1em;
+  padding: 0.2rem 0.35rem;
+}
+
 .hive-status,
 .hive-note {
   margin: 0.55rem 0 0;

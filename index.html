@@ -106,6 +106,10 @@
               <button type="button" data-filter="storage" aria-pressed="false">STORAGE</button>
               <button type="button" data-filter="iops" aria-pressed="false">IOPS</button>
               <button type="button" data-filter="net" aria-pressed="false">NET</button>
+              <label class="hive-search-wrap" for="hive-search">
+                <span class="hive-label">FIND:</span>
+                <input type="search" id="hive-search" class="hive-search" placeholder="MIND01 / ONLINE" autocomplete="off" spellcheck="false" aria-label="Search minds">
+              </label>
             </div>
 
             <p class="hive-swipe">SCROLL TABLE FOR MORE COLUMNS</p>
@@ -134,6 +138,17 @@
                 </thead>
                 <tbody id="hive-body"></tbody>
               </table>
+            </div>
+
+            <div class="hive-bar hive-pager" id="hive-pager" role="navigation" aria-label="Minds pagination">
+              <button type="button" data-page="prev" disabled>◀ PREV</button>
+              <span class="hive-page-info" id="hive-page-info">PAGE 1 / 1</span>
+              <button type="button" data-page="next" disabled>NEXT ▶</button>
+              <span class="hive-label">ROWS:</span>
+              <button type="button" data-pagesize="25" aria-pressed="true" class="is-on">25</button>
+              <button type="button" data-pagesize="50" aria-pressed="false">50</button>
+              <button type="button" data-pagesize="100" aria-pressed="false">100</button>
+              <button type="button" data-pagesize="all" aria-pressed="false">ALL</button>
             </div>
 
             <p class="hive-status" id="hive-status">LOADING MINDS FROM DEVICE 8.</p>

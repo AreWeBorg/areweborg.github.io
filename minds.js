@@ -26,15 +26,22 @@
   const totalsEl = document.getElementById("hive-totals");
   const sortEl = document.getElementById("hive-sort");
   const filterEl = document.getElementById("hive-filters");
+  const searchEl = document.getElementById("hive-search");
+  const pagerEl = document.getElementById("hive-pager");
+  const pageInfoEl = document.getElementById("hive-page-info");
   const tableEl = document.getElementById("hive-table");
   const bodyEl = document.getElementById("hive-body");
   const statusEl = document.getElementById("hive-status");
 
   const view = {
     minds: [],
+    summary: null,
     sortKey: "id",
     sortDir: "asc",
     filter: "all",
+    query: "",
+    page: 1,
+    pageSize: 25,
   };
 
   function isPending(value) {
@@ -113,12 +120,37 @@
     return view.sortDir === "asc" ? cmp : -cmp;
   }
 
+  function matchesQuery(mind, q) {
+    if (!q) return true;
+    if (String(mind.id || "").toLowerCase().includes(q)) return true;
+    if (Array.isArray(mind.tags) && mind.tags.some((t) => String(t).toLowerCase().includes(q))) return true;
+    const on = asBool(mind.online);
+    if (on === true && "online".includes(q)) return true;
+    if (on === false && "offline".includes(q)) return true;
+    return false;
+  }
+
   function visibleMinds() {
+    const q = view.query.trim().toLowerCase();
     const rows = view.minds.filter((mind) => {
-      if (view.filter === "all") return true;
-      return Array.isArray(mind.tags) && mind.tags.includes(view.filter);
+      if (view.filter !== "all" && !(Array.isArray(mind.tags) && mind.tags.includes(view.filter))) {
+        return false;
+      }
+      return matchesQuery(mind, q);
     });
     return rows.slice().sort(compareMinds);
+  }
+
+  function pagedMinds(rows) {
+    if (view.pageSize === "all") {
+      return { slice: rows, page: 1, totalPages: 1 };
+    }
+    const size = Math.max(1, Number(view.pageSize) || 25);
+    const totalPages = Math.max(1, Math.ceil(rows.length / size));
+    const page = Math.min(Math.max(1, view.page), totalPages);
+    view.page = page;
+    const start = (page - 1) * size;
+    return { slice: rows.slice(start, start + size), page, totalPages };
   }
 
   function sumField(list, key) {
@@ -135,22 +167,27 @@
     return n.toFixed(digits).replace(/\.0+$/, "").replace(/(\.\d*?)0+$/, "$1");
   }
 
-  function renderTotals() {
+  function renderTotals(rows) {
     const all = view.minds;
-    const shown = visibleMinds();
-    const vcpu = sumField(all, "vcpu");
-    const ram = sumField(all, "ramGib");
-    const storage = sumField(all, "storageGb");
+    const s = view.summary;
+    const total = s && typeof s.total === "number" ? s.total : all.length;
+    const vcpu = s && typeof s.total_vcpus === "number" ? s.total_vcpus : sumField(all, "vcpu");
+    const ram = s && typeof s.total_ram_gib === "number" ? s.total_ram_gib : sumField(all, "ramGib");
+    const storage = s && typeof s.total_storage_gb === "number" ? s.total_storage_gb : sumField(all, "storageGb");
     const known = all.filter((m) => asBool(m.online) != null);
-    const online = known.filter((m) => asBool(m.online)).length;
+    const online = s && typeof s.online === "number"
+      ? s.online
+      : known.filter((m) => asBool(m.online)).length;
+    const onlineText = (s && typeof s.online === "number") || known.length ? online + "/" + total : PENDING;
+
     totalsEl.innerHTML = "";
     const items = [
-      ["MINDS", String(all.length)],
-      ["ONLINE", known.length ? online + "/" + all.length : PENDING],
+      ["MINDS", String(total)],
+      ["ONLINE", onlineText],
       ["VCPU", String(vcpu)],
       ["RAM", formatTotal(ram, 1) + " GiB"],
       ["STORAGE", formatTotal(storage, 1) + " GB"],
-      ["SHOWN", String(shown.length)],
+      ["SHOWN", String(rows.length)],
     ];
     for (const [label, value] of items) {
       const cell = document.createElement("div");
@@ -174,6 +211,7 @@
       view.sortKey = key;
       view.sortDir = key === "id" ? "asc" : "desc";
     }
+    view.page = 1;
     render();
   }
 
@@ -213,10 +251,9 @@
     }
   }
 
-  function renderBody() {
-    const rows = visibleMinds();
+  function renderBody(slice) {
     bodyEl.innerHTML = "";
-    if (!rows.length) {
+    if (!slice.length) {
       const tr = document.createElement("tr");
       const td = document.createElement("td");
       td.colSpan = COLS.length;
@@ -226,7 +263,8 @@
       bodyEl.append(tr);
       return;
     }
-    for (const mind of rows) {
+    const frag = document.createDocumentFragment();
+    for (const mind of slice) {
       const tr = document.createElement("tr");
       for (const col of COLS) {
         const td = document.createElement("td");
@@ -242,12 +280,27 @@
         if (text === "OFFLINE") td.classList.add("is-offline");
         tr.append(td);
       }
-      bodyEl.append(tr);
+      frag.append(tr);
+    }
+    bodyEl.append(frag);
+  }
+
+  function renderPager(page, totalPages) {
+    if (!pagerEl) return;
+    const prevBtn = pagerEl.querySelector('[data-page="prev"]');
+    const nextBtn = pagerEl.querySelector('[data-page="next"]');
+    if (prevBtn) prevBtn.disabled = page <= 1;
+    if (nextBtn) nextBtn.disabled = page >= totalPages;
+    if (pageInfoEl) pageInfoEl.textContent = "PAGE " + page + " / " + totalPages;
+    for (const btn of pagerEl.querySelectorAll("[data-pagesize]")) {
+      const val = btn.dataset.pagesize;
+      const on = String(view.pageSize) === val;
+      btn.classList.toggle("is-on", on);
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
     }
   }
 
-  function renderStatus() {
-    const rows = visibleMinds();
+  function renderStatus(rows, page, totalPages) {
     const col = COLS.find((c) => c.key === view.sortKey);
     const dir = view.sortDir === "asc" ? "ASC" : "DESC";
     const filter = view.filter === "all" ? "ALL" : view.filter.toUpperCase();
@@ -256,6 +309,10 @@
       rows.length +
       " MIND" +
       (rows.length === 1 ? "" : "S") +
+      "  ·  PAGE " +
+      page +
+      "/" +
+      totalPages +
       "  ·  SORT " +
       (col ? col.label : "NODE") +
       " " +
@@ -265,12 +322,15 @@
   }
 
   function render() {
-    renderTotals();
+    const rows = visibleMinds();
+    const { slice, page, totalPages } = pagedMinds(rows);
+    renderTotals(rows);
     renderSortBar();
     renderFilters();
     renderHead();
-    renderBody();
-    renderStatus();
+    renderBody(slice);
+    renderPager(page, totalPages);
+    renderStatus(rows, page, totalPages);
   }
 
   function bindControls() {
@@ -282,8 +342,38 @@
       const btn = ev.target.closest("[data-filter]");
       if (!btn || !FILTERS.includes(btn.dataset.filter)) return;
       view.filter = btn.dataset.filter;
+      view.page = 1;
       render();
     });
+    if (searchEl) {
+      searchEl.addEventListener("input", () => {
+        view.query = searchEl.value || "";
+        view.page = 1;
+        render();
+      });
+    }
+    if (pagerEl) {
+      pagerEl.addEventListener("click", (ev) => {
+        const pageBtn = ev.target.closest("[data-page]");
+        if (pageBtn) {
+          if (pageBtn.dataset.page === "prev" && view.page > 1) {
+            view.page -= 1;
+            render();
+          } else if (pageBtn.dataset.page === "next") {
+            view.page += 1;
+            render();
+          }
+          return;
+        }
+        const sizeBtn = ev.target.closest("[data-pagesize]");
+        if (sizeBtn) {
+          const val = sizeBtn.dataset.pagesize;
+          view.pageSize = val === "all" ? "all" : Number(val) || 25;
+          view.page = 1;
+          render();
+        }
+      });
+    }
     tableEl.addEventListener("click", (ev) => {
       const btn = ev.target.closest("th[data-sort] button, th[data-sort]");
       if (!btn) return;
@@ -300,6 +390,7 @@
       const data = await res.json();
       const minds = Array.isArray(data) ? data : data.minds;
       if (!Array.isArray(minds)) throw new Error("bad schema");
+      view.summary = data && !Array.isArray(data) && typeof data.summary === "object" ? data.summary : null;
       view.minds = minds.filter((m) => m && typeof m.id === "string");
       bindControls();
       render();
