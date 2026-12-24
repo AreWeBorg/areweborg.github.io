@@ -2,13 +2,13 @@
   "schema": 5,
   "summary": {
     "total": 5,
-    "online": 2,
-    "offline": 3,
+    "online": 3,
+    "offline": 2,
     "total_vcpus": 14,
     "total_ram_gib": 64.2,
     "total_gpus": 3,
     "total_storage_gb": 1107.3,
-    "generated_at": "2026-12-24T15:44:52Z"
+    "generated_at": "2026-12-24T16:00:18Z"
   },
   "minds": [
     {
@@ -119,7 +119,7 @@
       "pingMs": 20.46,
       "root": true,
       "publicIp": false,
-      "online": false,
+      "online": true,
       "tags": ["cpu", "ram", "gpu", "iops", "net"]
     }
   ]
