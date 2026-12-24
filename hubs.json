@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "summary": {
-    "total": 11,
-    "online": 11,
+    "total": 12,
+    "online": 12,
     "offline": 0,
-    "generated_at": "2026-12-24T23:04:53Z"
+    "generated_at": "2026-12-24T23:19:58Z"
   },
   "hubs": [
     {
@@ -161,9 +161,10 @@
       "lat": 51.51,
       "lon": -0.13,
       "ookla": {
-        "download_mbps": null,
-        "upload_mbps": null,
-        "ping_ms": null
+        "download_mbps": 4721.9,
+        "upload_mbps": 4686.4,
+        "ping_ms": 0.92,
+        "tested_at": "2026-12-24T23:08:45Z"
       }
     },
     {
@@ -176,9 +177,26 @@
       "lat": 52.23,
       "lon": 21.01,
       "ookla": {
-        "download_mbps": null,
-        "upload_mbps": null,
-        "ping_ms": null
+        "download_mbps": 242.8,
+        "upload_mbps": 241.4,
+        "ping_ms": 25.02,
+        "tested_at": "2026-12-24T23:09:09Z"
+      }
+    },
+    {
+      "name": "hub12",
+      "status": "ONLINE",
+      "online": true,
+      "provider": "OVHcloud Public Cloud",
+      "location": "Gravelines",
+      "city": "Gravelines",
+      "lat": 50.99,
+      "lon": 2.13,
+      "ookla": {
+        "download_mbps": 232.8,
+        "upload_mbps": 241.7,
+        "ping_ms": 0.34,
+        "tested_at": "2026-12-24T23:09:27Z"
       }
     }
   ]
