@@ -2,13 +2,13 @@
   "schema": 5,
   "summary": {
     "total": 5,
-    "online": 1,
-    "offline": 4,
+    "online": 2,
+    "offline": 3,
     "total_vcpus": 14,
     "total_ram_gib": 64.2,
     "total_gpus": 3,
     "total_storage_gb": 1107.3,
-    "generated_at": "2026-12-24T15:29:43Z"
+    "generated_at": "2026-12-24T15:44:52Z"
   },
   "minds": [
     {
@@ -52,7 +52,7 @@
       "pingMs": 6.28,
       "root": true,
       "publicIp": false,
-      "online": false,
+      "online": true,
       "tags": ["net"]
     },
     {
