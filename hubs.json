@@ -4,7 +4,7 @@
     "total": 19,
     "online": 19,
     "offline": 0,
-    "generated_at": "2026-12-25T00:55:35Z"
+    "generated_at": "2026-12-25T00:59:28Z"
   },
   "hubs": [
     {
@@ -300,14 +300,15 @@
       "status": "ONLINE",
       "online": true,
       "provider": "AWS Lightsail",
-      "location": "eu-south-2a",
-      "city": "eu-south-2a",
-      "lat": null,
-      "lon": null,
+      "location": "Spain",
+      "city": "Spain",
+      "lat": 41.65,
+      "lon": -0.88,
       "ookla": {
-        "download_mbps": null,
-        "upload_mbps": null,
-        "ping_ms": null
+        "download_mbps": 4602.1,
+        "upload_mbps": 4110.9,
+        "ping_ms": 5.17,
+        "tested_at": "2026-12-25T00:58:31Z"
       }
     }
   ]
