@@ -4,7 +4,7 @@
     "total": 18,
     "online": 18,
     "offline": 0,
-    "generated_at": "2026-12-25T16:47:37Z"
+    "generated_at": "2026-12-25T17:02:49Z"
   },
   "hubs": [
     {
@@ -225,9 +225,10 @@
       "lat": 35.68,
       "lon": 139.65,
       "ookla": {
-        "download_mbps": null,
-        "upload_mbps": null,
-        "ping_ms": null
+        "download_mbps": 1056.9,
+        "upload_mbps": 1345.0,
+        "ping_ms": 34.59,
+        "tested_at": "2026-12-25T16:55:40Z"
       }
     },
     {
@@ -240,9 +241,10 @@
       "lat": -33.87,
       "lon": 151.21,
       "ookla": {
-        "download_mbps": null,
-        "upload_mbps": null,
-        "ping_ms": null
+        "download_mbps": 756.4,
+        "upload_mbps": 909.4,
+        "ping_ms": 92.25,
+        "tested_at": "2026-12-25T16:55:40Z"
       }
     },
     {
@@ -255,9 +257,10 @@
       "lat": null,
       "lon": null,
       "ookla": {
-        "download_mbps": null,
-        "upload_mbps": null,
-        "ping_ms": null
+        "download_mbps": 692.7,
+        "upload_mbps": 5498.2,
+        "ping_ms": 109.54,
+        "tested_at": "2026-12-25T16:55:40Z"
       }
     },
     {
@@ -270,9 +273,10 @@
       "lat": null,
       "lon": null,
       "ookla": {
-        "download_mbps": null,
-        "upload_mbps": null,
-        "ping_ms": null
+        "download_mbps": 860.9,
+        "upload_mbps": 1112.7,
+        "ping_ms": 62.87,
+        "tested_at": "2026-12-25T16:55:40Z"
       }
     },
     {
@@ -285,9 +289,10 @@
       "lat": null,
       "lon": null,
       "ookla": {
-        "download_mbps": null,
-        "upload_mbps": null,
-        "ping_ms": null
+        "download_mbps": 1254.5,
+        "upload_mbps": 5632.5,
+        "ping_ms": 40.06,
+        "tested_at": "2026-12-25T16:55:40Z"
       }
     }
   ]
