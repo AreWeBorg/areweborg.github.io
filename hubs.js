@@ -59,8 +59,7 @@
     hub05: { dx: 10, dy: 4, anchor: "start" },
     hub06: { dx: 10, dy: 8, anchor: "start" },
     hub07: { dx: 10, dy: -4, anchor: "start" },
-    hub08: { dx: 10, dy: -6, anchor: "start" },
-    hub09: { dx: -10, dy: -4, anchor: "end" }
+    hub08: { dx: 10, dy: -6, anchor: "start" }
   };
 
   function projX(lon) {
