@@ -4,7 +4,7 @@
     "total": 6,
     "online": 6,
     "offline": 0,
-    "generated_at": "2026-12-25T20:36:49Z"
+    "generated_at": "2026-12-25T21:07:33Z"
   },
   "hubs": [
     {
@@ -17,10 +17,10 @@
       "lat": 59.33,
       "lon": 18.07,
       "ookla": {
-        "download_mbps": null,
-        "upload_mbps": null,
-        "ping_ms": null,
-        "tested_at": "2026-12-25T01:45:30Z"
+        "download_mbps": 3289.9,
+        "upload_mbps": 3619.3,
+        "ping_ms": 22.36,
+        "tested_at": "2026-12-25T20:59:03Z"
       }
     },
     {
@@ -33,10 +33,10 @@
       "lat": 50.11,
       "lon": 8.68,
       "ookla": {
-        "download_mbps": null,
-        "upload_mbps": null,
-        "ping_ms": null,
-        "tested_at": "2026-12-25T01:45:17Z"
+        "download_mbps": 3864.9,
+        "upload_mbps": 2246.0,
+        "ping_ms": 10.11,
+        "tested_at": "2026-12-25T20:59:38Z"
       }
     },
     {
@@ -49,10 +49,10 @@
       "lat": 38.95,
       "lon": -77.45,
       "ookla": {
-        "download_mbps": null,
-        "upload_mbps": null,
-        "ping_ms": null,
-        "tested_at": "2026-12-25T01:45:32Z"
+        "download_mbps": 3008.5,
+        "upload_mbps": 3006.6,
+        "ping_ms": 13.84,
+        "tested_at": "2026-12-25T21:00:15Z"
       }
     },
     {
@@ -65,10 +65,10 @@
       "lat": 1.35,
       "lon": 103.82,
       "ookla": {
-        "download_mbps": null,
-        "upload_mbps": null,
-        "ping_ms": null,
-        "tested_at": "2026-12-25T01:45:21Z"
+        "download_mbps": 1865.7,
+        "upload_mbps": 1853.8,
+        "ping_ms": 40.66,
+        "tested_at": "2026-12-25T21:00:56Z"
       }
     },
     {
@@ -81,10 +81,10 @@
       "lat": 60.17,
       "lon": 24.94,
       "ookla": {
-        "download_mbps": null,
-        "upload_mbps": null,
-        "ping_ms": null,
-        "tested_at": "2026-12-25T01:45:25Z"
+        "download_mbps": 4728.7,
+        "upload_mbps": 3441.0,
+        "ping_ms": 26.27,
+        "tested_at": "2026-12-25T21:02:19Z"
       }
     },
     {
