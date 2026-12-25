@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "summary": {
-    "total": 18,
+    "total": 19,
     "online": 18,
-    "offline": 0,
-    "generated_at": "2026-12-25T17:02:49Z"
+    "offline": 1,
+    "generated_at": "2026-12-25T17:33:39Z"
   },
   "hubs": [
     {
@@ -293,6 +293,21 @@
         "upload_mbps": 5632.5,
         "ping_ms": 40.06,
         "tested_at": "2026-12-25T16:55:40Z"
+      }
+    },
+    {
+      "name": "hub25",
+      "status": "OFFLINE",
+      "online": false,
+      "provider": "Vultr",
+      "location": "London",
+      "city": "London",
+      "lat": 51.51,
+      "lon": -0.13,
+      "ookla": {
+        "download_mbps": null,
+        "upload_mbps": null,
+        "ping_ms": null
       }
     }
   ]
