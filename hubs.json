@@ -16,7 +16,7 @@
       "city": "Stockholm",
       "lat": 59.33,
       "lon": 18.07,
-      "ookla": {
+      "iperf3": {
         "download_mbps": 3289.9,
         "upload_mbps": 3619.3,
         "ping_ms": 22.36,
@@ -32,9 +32,9 @@
       "city": "Frankfurt",
       "lat": 50.11,
       "lon": 8.68,
-      "ookla": {
+      "iperf3": {
         "download_mbps": 3864.9,
-        "upload_mbps": 2246.0,
+        "upload_mbps": 2246,
         "ping_ms": 10.11,
         "tested_at": "2026-12-25T20:59:38Z"
       }
@@ -48,7 +48,7 @@
       "city": "Virginia",
       "lat": 38.95,
       "lon": -77.45,
-      "ookla": {
+      "iperf3": {
         "download_mbps": 3008.5,
         "upload_mbps": 3006.6,
         "ping_ms": 13.84,
@@ -64,7 +64,7 @@
       "city": "Singapore",
       "lat": 1.35,
       "lon": 103.82,
-      "ookla": {
+      "iperf3": {
         "download_mbps": 1865.7,
         "upload_mbps": 1853.8,
         "ping_ms": 40.66,
@@ -80,9 +80,9 @@
       "city": "Helsinki",
       "lat": 60.17,
       "lon": 24.94,
-      "ookla": {
+      "iperf3": {
         "download_mbps": 4728.7,
-        "upload_mbps": 3441.0,
+        "upload_mbps": 3441,
         "ping_ms": 26.27,
         "tested_at": "2026-12-25T21:02:19Z"
       }
@@ -96,10 +96,10 @@
       "city": "London",
       "lat": 51.51,
       "lon": -0.13,
-      "ookla": {
-        "download_mbps": 4333.0,
-        "upload_mbps": 8769.0,
-        "ping_ms": 15.0,
+      "iperf3": {
+        "download_mbps": 4333,
+        "upload_mbps": 8769,
+        "ping_ms": 15,
         "tested_at": "2026-12-25T17:47:49Z"
       }
     }

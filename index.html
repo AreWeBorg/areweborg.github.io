@@ -3,227 +3,289 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>ARE WE BORG? // C64</title>
-  <meta name="description" content="AreWeBorg — a Commodore 64 pixel-art meditation on the modern connected human and the Borg Collective.">
-  <meta name="theme-color" content="#0000AA">
+  <title>ARE WE BORG? // COLLECTIVE</title>
+  <meta name="description" content="AreWeBorg — a meditation on the modern connected human, global relay map, and anonymized compute telemetry.">
+  <meta name="theme-color" content="#040806">
   <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://areweborg.online/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://areweborg.online/">
-  <meta property="og:title" content="ARE WE BORG? // C64">
-  <meta property="og:description" content="A Commodore 64 graphics homepage: the glowing screen, the ocular implant, the cube. Are we Borg?">
+  <meta property="og:title" content="ARE WE BORG? // COLLECTIVE">
+  <meta property="og:description" content="The screen is a targeting laser. The feed is a hive. Are we Borg?">
   <meta property="og:image" content="https://areweborg.online/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:site_name" content="AreWeBorg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="ARE WE BORG? // C64">
-  <meta name="twitter:description" content="A Commodore 64 pixel-art meditation on assimilation by convenience.">
+  <meta name="twitter:title" content="ARE WE BORG? // COLLECTIVE">
+  <meta name="twitter:description" content="The screen is a targeting laser. The feed is a hive.">
   <meta name="twitter:image" content="https://areweborg.online/og.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip" href="#stage">Skip to artwork</a>
+  <a class="skip" href="#collective">Skip to overview</a>
   <a class="skip skip-hubs" href="#hubs">Skip to hub map</a>
-  <a class="skip skip-hive" href="#hive">Skip to hive table</a>
+  <a class="skip skip-hive" href="#hive">Skip to resource table</a>
 
-  <div class="room">
-    <header class="mast">
-      <p class="kicker">COMMODORE 64 · VIC-II · 320×200</p>
-      <h1>ARE WE BORG?</h1>
-    </header>
+  <header class="hud-topbar">
+    <div class="hud-topbar-inner">
+      <a class="hud-brand" href="#collective">
+        <span class="hud-pip" aria-hidden="true"></span>
+        <span>AREWEBORG // ONLINE</span>
+      </a>
+      <nav class="hud-nav" aria-label="Primary navigation">
+        <a href="#collective" class="hud-nav-link">[COLLECTIVE]</a>
+        <a href="#hubs" class="hud-nav-link">[HUB MAP]</a>
+        <a href="#hive" class="hud-nav-link">[RESOURCES]</a>
+      </nav>
+      <div class="hud-badge">
+        <span class="hud-dot-pulse" aria-hidden="true"></span>
+        <span>COLLECTIVE ONLINE</span>
+      </div>
+    </div>
+  </header>
 
-    <main id="stage" class="stage">
-      <div class="crt" id="crt">
-        <div class="bezel">
-          <div class="border" id="border">
-            <div class="screen-wrap">
-              <canvas id="screen" width="320" height="200" aria-label="Commodore 64 artwork: a human face lit by a smartphone and assimilated by Borg optics"></canvas>
-              <div class="scanlines" id="scanlines" aria-hidden="true"></div>
-              <div class="glow" aria-hidden="true"></div>
-            </div>
+  <div class="shell">
+    <section class="hero" id="collective" aria-labelledby="hero-title">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">AREWEBORG.ONLINE · BORG COLLECTIVE TELEMETRY</p>
+          <h1 id="hero-title">ARE WE <span class="accent-emerald">BORG</span>?</h1>
+          <p class="hero-lead">
+            The screen is a targeting laser. The feed is a hive.
+            An open-source distributed network of global relays and anonymized compute nodes.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#hubs">OPEN HUB MAP</a>
+            <a class="btn-secondary" href="#hive">VIEW RESOURCES</a>
           </div>
         </div>
-      </div>
 
-      <p class="caption" id="caption">The screen is a targeting laser. The feed is a hive.</p>
-
-      <nav class="modes" aria-label="Artwork modes">
-        <button type="button" data-mode="artwork" class="is-on" aria-pressed="true">F1 ARTWORK</button>
-        <button type="button" data-mode="assimilation" aria-pressed="false">F3 ASSIMILATION</button>
-        <button type="button" data-mode="manifesto" aria-pressed="false">F5 MANIFESTO</button>
-        <button type="button" data-mode="monitor" aria-pressed="false">F7 MONITOR</button>
-      </nav>
-
-      <div class="toggles" aria-label="Display and sound">
-        <button type="button" id="btn-sound" aria-pressed="false">SOUND: OFF</button>
-        <button type="button" id="btn-crt" aria-pressed="true">CRT: ON</button>
-        <button type="button" id="btn-border" aria-pressed="true">BORDER: ON</button>
-        <button type="button" id="btn-replay">REPLAY BOOT</button>
-        <button type="button" id="btn-skip">SKIP</button>
-      </div>
-    </main>
-
-    <section class="hive hubmap" id="hubs" aria-labelledby="hubs-title">
-      <div class="hive-bezel">
-        <div class="hive-border">
-          <div class="hive-screen">
-            <header class="hive-head">
-              <p class="hive-kicker">HIVEMIND · GLOBAL MESH · OOKLA SPEEDTEST</p>
-              <h2 id="hubs-title">HUB WORLD MAP</h2>
-            </header>
-
-            <div class="hub-totals" id="hub-totals" aria-live="polite"></div>
-
-            <div class="hive-bar hub-view-bar" id="hub-view-bar" role="toolbar" aria-label="Map region zoom">
-              <span class="hive-label">VIEW:</span>
-              <button type="button" data-view="world" class="is-on" aria-pressed="true">WORLD</button>
-              <button type="button" data-view="europe" aria-pressed="false">EUROPE ZOOM</button>
-              <span class="hub-legend" aria-hidden="true">
-                <span class="hub-dot hub-dot-on"></span>ONLINE
-                <span class="hub-dot hub-dot-off"></span>OFFLINE
-              </span>
+        <div class="hero-emblem" aria-hidden="true">
+          <div class="cube-frame">
+            <svg class="borg-cube-svg" viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="cubeGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#22c55e" stop-opacity="0.28"/>
+                  <stop offset="55%" stop-color="#06b6d4" stop-opacity="0.10"/>
+                  <stop offset="100%" stop-color="#040806" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="topFace" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#143824"/>
+                  <stop offset="100%" stop-color="#0a1f14"/>
+                </linearGradient>
+                <linearGradient id="leftFace" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#0c2418"/>
+                  <stop offset="100%" stop-color="#06120c"/>
+                </linearGradient>
+                <linearGradient id="rightFace" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#082026"/>
+                  <stop offset="100%" stop-color="#051014"/>
+                </linearGradient>
+              </defs>
+              <circle cx="130" cy="130" r="118" fill="url(#cubeGlow)"/>
+              <circle cx="130" cy="130" r="108" stroke="#22c55e" stroke-opacity="0.18" stroke-dasharray="4 6"/>
+              <circle cx="130" cy="130" r="92" stroke="#06b6d4" stroke-opacity="0.16" stroke-dasharray="2 8"/>
+              <polygon points="130,34 214,82 130,130 46,82" fill="url(#topFace)" stroke="#22c55e" stroke-width="2" stroke-linejoin="round"/>
+              <polygon points="46,82 130,130 130,226 46,178" fill="url(#leftFace)" stroke="#22c55e" stroke-width="2" stroke-linejoin="round"/>
+              <polygon points="214,82 130,130 130,226 214,178" fill="url(#rightFace)" stroke="#06b6d4" stroke-width="2" stroke-linejoin="round"/>
+              <line x1="74" y1="66" x2="158" y2="114" stroke="#22c55e" stroke-opacity="0.35" stroke-width="1"/>
+              <line x1="102" y1="50" x2="186" y2="98" stroke="#22c55e" stroke-opacity="0.35" stroke-width="1"/>
+              <line x1="186" y1="66" x2="102" y2="114" stroke="#22c55e" stroke-opacity="0.35" stroke-width="1"/>
+              <line x1="158" y1="50" x2="74" y2="98" stroke="#22c55e" stroke-opacity="0.35" stroke-width="1"/>
+              <line x1="74" y1="98" x2="74" y2="194" stroke="#22c55e" stroke-opacity="0.3" stroke-width="1"/>
+              <line x1="102" y1="114" x2="102" y2="210" stroke="#22c55e" stroke-opacity="0.3" stroke-width="1"/>
+              <line x1="46" y1="114" x2="130" y2="162" stroke="#22c55e" stroke-opacity="0.3" stroke-width="1"/>
+              <line x1="46" y1="146" x2="130" y2="194" stroke="#22c55e" stroke-opacity="0.3" stroke-width="1"/>
+              <line x1="158" y1="114" x2="158" y2="210" stroke="#06b6d4" stroke-opacity="0.32" stroke-width="1"/>
+              <line x1="186" y1="98" x2="186" y2="194" stroke="#06b6d4" stroke-opacity="0.32" stroke-width="1"/>
+              <line x1="130" y1="162" x2="214" y2="114" stroke="#06b6d4" stroke-opacity="0.32" stroke-width="1"/>
+              <line x1="130" y1="194" x2="214" y2="146" stroke="#06b6d4" stroke-opacity="0.32" stroke-width="1"/>
+              <polygon points="130,96 160,113 130,130 100,113" fill="#22c55e" fill-opacity="0.22" stroke="#4ade80" stroke-width="1.5"/>
+              <circle cx="130" cy="130" r="6" fill="#4ade80"/>
+              <circle cx="130" cy="130" r="12" stroke="#4ade80" stroke-opacity="0.55" stroke-width="1.2"/>
+              <circle cx="130" cy="34" r="3.5" fill="#4ade80"/>
+              <circle cx="46" cy="82" r="3.5" fill="#4ade80"/>
+              <circle cx="214" cy="82" r="3.5" fill="#06b6d4"/>
+              <circle cx="46" cy="178" r="3.5" fill="#22c55e"/>
+              <circle cx="214" cy="178" r="3.5" fill="#06b6d4"/>
+              <circle cx="130" cy="226" r="3.5" fill="#4ade80"/>
+            </svg>
+            <div class="cube-caption">
+              <span>AREWEBORG</span>
+              <span class="cube-sep">·</span>
+              <span>COLLECTIVE</span>
             </div>
-
-            <div class="hub-map-wrap">
-              <svg id="hub-map-svg" class="hub-map-svg" viewBox="0 0 720 340" role="img" aria-label="Commodore 64 world map of HiveMind hubs"></svg>
-            </div>
-
-            <div class="hub-card" id="hub-card" aria-live="polite">
-              <p class="hub-card-empty">LOADING HUB TELEMETRY...</p>
-            </div>
-
-            <p class="hive-swipe">TAP A HUB ON THE MAP OR TABLE · SCROLL FOR MORE COLUMNS</p>
-            <div class="hive-table-wrap">
-              <table class="hive-table hub-table" id="hub-table">
-                <caption class="sr-only">HiveMind hubs, locations, providers, and official Ookla Speedtest results</caption>
-                <thead>
-                  <tr>
-                    <th scope="col" data-sort="name" data-label="HUB" aria-sort="ascending"><button type="button" class="is-on">HUB ▲</button></th>
-                    <th scope="col" data-sort="online" data-label="STATUS" aria-sort="none"><button type="button">STATUS</button></th>
-                    <th scope="col" data-sort="city" data-label="LOCATION" aria-sort="none"><button type="button">LOCATION</button></th>
-                    <th scope="col" data-sort="provider" data-label="PROVIDER" aria-sort="none"><button type="button">PROVIDER</button></th>
-                    <th scope="col" data-sort="down" data-label="DOWN (Mbps)" aria-sort="none"><button type="button">DOWN (Mbps)</button></th>
-                    <th scope="col" data-sort="up" data-label="UP (Mbps)" aria-sort="none"><button type="button">UP (Mbps)</button></th>
-                    <th scope="col" data-sort="ping" data-label="PING (ms)" aria-sort="none"><button type="button">PING (ms)</button></th>
-                  </tr>
-                </thead>
-                <tbody id="hub-body"></tbody>
-              </table>
-            </div>
-
-            <p class="hive-status" id="hub-status">LOADING HUBS FROM DEVICE 8.</p>
-            <p class="hive-note">OFFICIAL OOKLA SPEEDTEST CLI RESULTS. ANONYMIZED TELEMETRY — NO IP ADDRESSES PUBLISHED.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="hive" id="hive" aria-labelledby="hive-title">
-      <div class="hive-bezel">
-        <div class="hive-border">
-          <div class="hive-screen">
-            <header class="hive-head">
-              <p class="hive-kicker">HIVEMIND · RESOURCES · BENCHMARKS</p>
-              <h2 id="hive-title">MIND RESOURCES</h2>
-            </header>
-
-            <div class="hive-totals" id="hive-totals" aria-live="polite"></div>
-
-            <div class="hive-bar" id="hive-sort" role="toolbar" aria-label="Sort minds">
-              <span class="hive-label">SORT BY:</span>
-              <button type="button" data-sort="id" data-label="NODE" aria-pressed="true">NODE</button>
-              <button type="button" data-sort="online" data-label="STATUS" aria-pressed="false">STATUS</button>
-              <button type="button" data-sort="vcpu" data-label="CPU" aria-pressed="false">CPU</button>
-              <button type="button" data-sort="ramGib" data-label="RAM" aria-pressed="false">RAM</button>
-              <button type="button" data-sort="gpu" data-label="GPU" aria-pressed="false">GPU</button>
-              <button type="button" data-sort="storageGb" data-label="STORAGE" aria-pressed="false">STORAGE</button>
-              <button type="button" data-sort="root" data-label="ROOT" aria-pressed="false">ROOT</button>
-              <button type="button" data-sort="publicIp" data-label="PUBLIC IP" aria-pressed="false">PUBLIC IP</button>
-              <button type="button" data-sort="sysbenchEps" data-label="CPU BENCH" aria-pressed="false">CPU BENCH</button>
-              <button type="button" data-sort="fioRand4kReadIops" data-label="IOPS RD" aria-pressed="false">IOPS RD</button>
-              <button type="button" data-sort="fioRand4kWriteIops" data-label="IOPS WR" aria-pressed="false">IOPS WR</button>
-              <button type="button" data-sort="fioSeqReadMBps" data-label="SEQ RD" aria-pressed="false">SEQ RD</button>
-              <button type="button" data-sort="fioSeqWriteMBps" data-label="SEQ WR" aria-pressed="false">SEQ WR</button>
-              <button type="button" data-sort="netDownMbps" data-label="NET DOWN" aria-pressed="false">NET DOWN</button>
-              <button type="button" data-sort="netUpMbps" data-label="NET UP" aria-pressed="false">NET UP</button>
-              <button type="button" data-sort="pingMs" data-label="PING" aria-pressed="false">PING</button>
-            </div>
-
-            <div class="hive-bar hive-filters" id="hive-filters" role="toolbar" aria-label="Filter minds by tag">
-              <span class="hive-label">FILTER:</span>
-              <button type="button" data-filter="all" aria-pressed="true">ALL</button>
-              <button type="button" data-filter="cpu" aria-pressed="false">CPU</button>
-              <button type="button" data-filter="ram" aria-pressed="false">RAM</button>
-              <button type="button" data-filter="gpu" aria-pressed="false">GPU</button>
-              <button type="button" data-filter="storage" aria-pressed="false">STORAGE</button>
-              <button type="button" data-filter="iops" aria-pressed="false">IOPS</button>
-              <button type="button" data-filter="net" aria-pressed="false">NET</button>
-              <label class="hive-search-wrap" for="hive-search">
-                <span class="hive-label">FIND:</span>
-                <input type="search" id="hive-search" class="hive-search" placeholder="MIND01 / ONLINE" autocomplete="off" spellcheck="false" aria-label="Search minds">
-              </label>
-            </div>
-
-            <p class="hive-swipe">SCROLL TABLE FOR MORE COLUMNS</p>
-            <div class="hive-table-wrap">
-              <table class="hive-table" id="hive-table">
-                <caption class="sr-only">HiveMind mind resources and benchmarks</caption>
-                <thead>
-                  <tr>
-                    <th scope="col" data-sort="id" aria-sort="ascending"><button type="button">NODE ▲</button></th>
-                    <th scope="col" data-sort="online" aria-sort="none"><button type="button">STATUS</button></th>
-                    <th scope="col" data-sort="vcpu" aria-sort="none"><button type="button">CPU</button></th>
-                    <th scope="col" data-sort="ramGib" aria-sort="none"><button type="button">RAM</button></th>
-                    <th scope="col" data-sort="gpu" aria-sort="none"><button type="button">GPU</button></th>
-                    <th scope="col" data-sort="storageGb" aria-sort="none"><button type="button">STORAGE</button></th>
-                    <th scope="col" data-sort="root" aria-sort="none"><button type="button">ROOT</button></th>
-                    <th scope="col" data-sort="publicIp" aria-sort="none"><button type="button">PUBLIC IP</button></th>
-                    <th scope="col" data-sort="sysbenchEps" aria-sort="none"><button type="button">CPU BENCH</button></th>
-                    <th scope="col" data-sort="fioRand4kReadIops" aria-sort="none"><button type="button">IOPS RD</button></th>
-                    <th scope="col" data-sort="fioRand4kWriteIops" aria-sort="none"><button type="button">IOPS WR</button></th>
-                    <th scope="col" data-sort="fioSeqReadMBps" aria-sort="none"><button type="button">SEQ RD</button></th>
-                    <th scope="col" data-sort="fioSeqWriteMBps" aria-sort="none"><button type="button">SEQ WR</button></th>
-                    <th scope="col" data-sort="netDownMbps" aria-sort="none"><button type="button">NET DOWN</button></th>
-                    <th scope="col" data-sort="netUpMbps" aria-sort="none"><button type="button">NET UP</button></th>
-                    <th scope="col" data-sort="pingMs" aria-sort="none"><button type="button">PING</button></th>
-                  </tr>
-                </thead>
-                <tbody id="hive-body"></tbody>
-              </table>
-            </div>
-
-            <div class="hive-bar hive-pager" id="hive-pager" role="navigation" aria-label="Minds pagination">
-              <button type="button" data-page="prev" disabled>◀ PREV</button>
-              <span class="hive-page-info" id="hive-page-info">PAGE 1 / 1</span>
-              <button type="button" data-page="next" disabled>NEXT ▶</button>
-              <span class="hive-label">ROWS:</span>
-              <button type="button" data-pagesize="25" aria-pressed="true" class="is-on">25</button>
-              <button type="button" data-pagesize="50" aria-pressed="false">50</button>
-              <button type="button" data-pagesize="100" aria-pressed="false">100</button>
-              <button type="button" data-pagesize="all" aria-pressed="false">ALL</button>
-            </div>
-
-            <p class="hive-status" id="hive-status">LOADING MINDS FROM DEVICE 8.</p>
-            <p class="hive-note">PENDING BENCHMARKS SHOW AS —. GPU SORTS BY FP16 TFLOPS. * CACHED SEQ WRITE. UPDATE MINDS.JSON AFTER EACH RUN.</p>
+    <section class="panel-section" id="hubs" aria-labelledby="hubs-title">
+      <div class="panel">
+        <header class="panel-head">
+          <div>
+            <p class="panel-kicker">GLOBAL MESH · OPEN-SOURCE iperf3 10G</p>
+            <h2 id="hubs-title">HUB WORLD MAP</h2>
           </div>
+          <div class="panel-meta">
+            <span class="role-chip role-online"><span class="chip-dot"></span>ONLINE</span>
+          </div>
+        </header>
+
+        <div class="totals-grid" id="hub-totals" aria-live="polite"></div>
+
+        <div class="toolbar hub-view-bar" id="hub-view-bar" role="toolbar" aria-label="Map region zoom">
+          <span class="toolbar-label">VIEWPORT:</span>
+          <button type="button" data-view="world" class="is-on" aria-pressed="true">WORLD</button>
+          <button type="button" data-view="europe" aria-pressed="false">EUROPE ZOOM</button>
+          <span class="hub-legend" aria-hidden="true">
+            <span class="legend-item"><span class="hub-dot hub-dot-on"></span>ONLINE</span>
+            <span class="legend-item"><span class="hub-dot hub-dot-off"></span>OFFLINE</span>
+          </span>
+        </div>
+
+        <div class="hub-map-wrap">
+          <svg id="hub-map-svg" class="hub-map-svg" viewBox="0 0 720 340" role="img" aria-label="World map of anonymized hubs"></svg>
+        </div>
+
+        <div class="hub-card" id="hub-card" aria-live="polite">
+          <p class="hub-card-empty">LOADING HUB TELEMETRY...</p>
+        </div>
+
+        <p class="swipe-hint">SELECT ANY HUB ON THE MAP OR TABLE · SCROLL HORIZONTALLY ON NARROW SCREENS</p>
+        <div class="table-wrap">
+          <table class="data-table hub-table" id="hub-table">
+            <caption class="sr-only">Anonymized hubs, locations, providers, and open-source iperf3 WAN benchmark results</caption>
+            <thead>
+              <tr>
+                <th scope="col" data-sort="name" data-label="HUB" aria-sort="ascending"><button type="button" class="is-on">HUB ▲</button></th>
+                <th scope="col" data-sort="online" data-label="STATUS" aria-sort="none"><button type="button">STATUS</button></th>
+                <th scope="col" data-sort="city" data-label="LOCATION" aria-sort="none"><button type="button">LOCATION</button></th>
+                <th scope="col" data-sort="provider" data-label="PROVIDER" aria-sort="none"><button type="button">PROVIDER</button></th>
+                <th scope="col" data-sort="down" data-label="DOWN (Mbps)" aria-sort="none"><button type="button">DOWN (Mbps)</button></th>
+                <th scope="col" data-sort="up" data-label="UP (Mbps)" aria-sort="none"><button type="button">UP (Mbps)</button></th>
+                <th scope="col" data-sort="ping" data-label="PING (ms)" aria-sort="none"><button type="button">PING (ms)</button></th>
+              </tr>
+            </thead>
+            <tbody id="hub-body"></tbody>
+          </table>
+        </div>
+
+        <div class="panel-foot">
+          <p class="status-line" id="hub-status">LOADING HUBS...</p>
+          <p class="note-line">OPEN-SOURCE iperf3 10G WAN RESULTS. ANONYMIZED TELEMETRY — NO IP ADDRESSES PUBLISHED.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel-section" id="hive" aria-labelledby="hive-title">
+      <div class="panel">
+        <header class="panel-head">
+          <div>
+            <p class="panel-kicker">COMPUTE RESOURCES · BENCHMARKS</p>
+            <h2 id="hive-title">NODE RESOURCE MATRIX</h2>
+          </div>
+        </header>
+
+        <div class="totals-grid" id="hive-totals" aria-live="polite"></div>
+
+        <div class="toolbar" id="hive-sort" role="toolbar" aria-label="Sort nodes">
+          <span class="toolbar-label">SORT BY:</span>
+          <button type="button" data-sort="id" data-label="NODE" aria-pressed="true">NODE</button>
+          <button type="button" data-sort="online" data-label="STATUS" aria-pressed="false">STATUS</button>
+          <button type="button" data-sort="vcpu" data-label="CPU" aria-pressed="false">CPU</button>
+          <button type="button" data-sort="ramGib" data-label="RAM" aria-pressed="false">RAM</button>
+          <button type="button" data-sort="gpu" data-label="GPU" aria-pressed="false">GPU</button>
+          <button type="button" data-sort="storageGb" data-label="STORAGE" aria-pressed="false">STORAGE</button>
+          <button type="button" data-sort="root" data-label="ROOT" aria-pressed="false">ROOT</button>
+          <button type="button" data-sort="publicIp" data-label="PUBLIC IP" aria-pressed="false">PUBLIC IP</button>
+          <button type="button" data-sort="sysbenchEps" data-label="CPU BENCH" aria-pressed="false">CPU BENCH</button>
+          <button type="button" data-sort="fioRand4kReadIops" data-label="IOPS RD" aria-pressed="false">IOPS RD</button>
+          <button type="button" data-sort="fioRand4kWriteIops" data-label="IOPS WR" aria-pressed="false">IOPS WR</button>
+          <button type="button" data-sort="fioSeqReadMBps" data-label="SEQ RD" aria-pressed="false">SEQ RD</button>
+          <button type="button" data-sort="fioSeqWriteMBps" data-label="SEQ WR" aria-pressed="false">SEQ WR</button>
+          <button type="button" data-sort="netDownMbps" data-label="NET DOWN" aria-pressed="false">NET DOWN</button>
+          <button type="button" data-sort="netUpMbps" data-label="NET UP" aria-pressed="false">NET UP</button>
+          <button type="button" data-sort="pingMs" data-label="PING" aria-pressed="false">PING</button>
+        </div>
+
+        <div class="toolbar toolbar-filters" id="hive-filters" role="toolbar" aria-label="Filter nodes by tag">
+          <span class="toolbar-label">FILTER:</span>
+          <button type="button" data-filter="all" aria-pressed="true">ALL</button>
+          <button type="button" data-filter="cpu" aria-pressed="false">CPU</button>
+          <button type="button" data-filter="ram" aria-pressed="false">RAM</button>
+          <button type="button" data-filter="gpu" aria-pressed="false">GPU</button>
+          <button type="button" data-filter="storage" aria-pressed="false">STORAGE</button>
+          <button type="button" data-filter="iops" aria-pressed="false">IOPS</button>
+          <button type="button" data-filter="net" aria-pressed="false">NET</button>
+          <label class="search-wrap" for="hive-search">
+            <span class="toolbar-label">FIND:</span>
+            <input type="search" id="hive-search" class="search-input" placeholder="MIND01 / ONLINE" autocomplete="off" spellcheck="false" aria-label="Search nodes">
+          </label>
+        </div>
+
+        <p class="swipe-hint">SCROLL TABLE FOR MORE COLUMNS</p>
+        <div class="table-wrap">
+          <table class="data-table" id="hive-table">
+            <caption class="sr-only">Anonymized node resources and benchmarks</caption>
+            <thead>
+              <tr>
+                <th scope="col" data-sort="id" aria-sort="ascending"><button type="button">NODE ▲</button></th>
+                <th scope="col" data-sort="online" aria-sort="none"><button type="button">STATUS</button></th>
+                <th scope="col" data-sort="vcpu" aria-sort="none"><button type="button">CPU</button></th>
+                <th scope="col" data-sort="ramGib" aria-sort="none"><button type="button">RAM</button></th>
+                <th scope="col" data-sort="gpu" aria-sort="none"><button type="button">GPU</button></th>
+                <th scope="col" data-sort="storageGb" aria-sort="none"><button type="button">STORAGE</button></th>
+                <th scope="col" data-sort="root" aria-sort="none"><button type="button">ROOT</button></th>
+                <th scope="col" data-sort="publicIp" aria-sort="none"><button type="button">PUBLIC IP</button></th>
+                <th scope="col" data-sort="sysbenchEps" aria-sort="none"><button type="button">CPU BENCH</button></th>
+                <th scope="col" data-sort="fioRand4kReadIops" aria-sort="none"><button type="button">IOPS RD</button></th>
+                <th scope="col" data-sort="fioRand4kWriteIops" aria-sort="none"><button type="button">IOPS WR</button></th>
+                <th scope="col" data-sort="fioSeqReadMBps" aria-sort="none"><button type="button">SEQ RD</button></th>
+                <th scope="col" data-sort="fioSeqWriteMBps" aria-sort="none"><button type="button">SEQ WR</button></th>
+                <th scope="col" data-sort="netDownMbps" aria-sort="none"><button type="button">NET DOWN</button></th>
+                <th scope="col" data-sort="netUpMbps" aria-sort="none"><button type="button">NET UP</button></th>
+                <th scope="col" data-sort="pingMs" aria-sort="none"><button type="button">PING</button></th>
+              </tr>
+            </thead>
+            <tbody id="hive-body"></tbody>
+          </table>
+        </div>
+
+        <div class="toolbar pager-bar" id="hive-pager" role="navigation" aria-label="Node pagination">
+          <button type="button" data-page="prev" disabled>◀ PREV</button>
+          <span class="page-info" id="hive-page-info">PAGE 1 / 1</span>
+          <button type="button" data-page="next" disabled>NEXT ▶</button>
+          <span class="toolbar-label">ROWS:</span>
+          <button type="button" data-pagesize="25" aria-pressed="true" class="is-on">25</button>
+          <button type="button" data-pagesize="50" aria-pressed="false">50</button>
+          <button type="button" data-pagesize="100" aria-pressed="false">100</button>
+          <button type="button" data-pagesize="all" aria-pressed="false">ALL</button>
+        </div>
+
+        <div class="panel-foot">
+          <p class="status-line" id="hive-status">LOADING RESOURCES...</p>
+          <p class="note-line">PENDING BENCHMARKS SHOW AS —. GPU SORTS BY FP16 TFLOPS. * CACHED SEQ WRITE. ANONYMIZED TELEMETRY.</p>
         </div>
       </div>
     </section>
 
     <footer class="foot">
-      <p>AREWEBORG.ONLINE · 16 COLOURS · NO RESISTANCE REQUIRED</p>
+      <p>AREWEBORG.ONLINE · BORG COLLECTIVE · NO RESISTANCE REQUIRED</p>
     </footer>
   </div>
 
   <noscript>
-    <p class="noscript">This artwork needs JavaScript to draw the C64 framebuffer. The question remains: are we Borg?</p>
+    <p class="noscript">JavaScript is required to render the interactive map and resource matrix.</p>
   </noscript>
 
-  <script src="app.js"></script>
   <script src="hubs.js"></script>
   <script src="minds.js"></script>
 </body>

@@ -1,21 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges">
-  <rect width="32" height="32" fill="#000000"/>
-  <rect x="2" y="2" width="28" height="28" fill="#0000AA"/>
-  <rect x="4" y="4" width="24" height="24" fill="#000000"/>
-  <!-- face -->
-  <rect x="8" y="8" width="10" height="14" fill="#DD8855"/>
-  <rect x="7" y="10" width="2" height="8" fill="#664400"/>
-  <rect x="9" y="7" width="8" height="3" fill="#333333"/>
-  <rect x="10" y="12" width="2" height="2" fill="#FFFFFF"/>
-  <rect x="11" y="13" width="1" height="1" fill="#000000"/>
-  <!-- borg implant -->
-  <rect x="16" y="11" width="6" height="5" fill="#777777"/>
-  <rect x="18" y="12" width="3" height="3" fill="#00CC55"/>
-  <rect x="19" y="13" width="1" height="1" fill="#AAFF66"/>
-  <rect x="22" y="13" width="6" height="1" fill="#00CC55"/>
-  <!-- phone -->
-  <rect x="20" y="18" width="7" height="10" fill="#333333"/>
-  <rect x="21" y="19" width="5" height="7" fill="#AAFFEE"/>
-  <rect x="22" y="21" width="3" height="1" fill="#0088FF"/>
-  <rect x="22" y="23" width="3" height="1" fill="#00CC55"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#040806"/>
+  <rect x="2" y="2" width="60" height="60" rx="8" fill="none" stroke="#22c55e" stroke-opacity="0.4" stroke-width="1.5"/>
+  <polygon points="32,8 54,20 32,32 10,20" fill="#0f291c" stroke="#22c55e" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="10,20 32,32 32,56 10,44" fill="#0a1c13" stroke="#22c55e" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="54,20 32,32 32,56 54,44" fill="#07140d" stroke="#06b6d4" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="21" y1="14" x2="43" y2="26" stroke="#4ade80" stroke-width="1.2" stroke-opacity="0.7"/>
+  <line x1="43" y1="14" x2="21" y2="26" stroke="#4ade80" stroke-width="1.2" stroke-opacity="0.7"/>
+  <circle cx="32" cy="32" r="3.2" fill="#4ade80"/>
 </svg>
