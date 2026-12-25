@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "summary": {
-    "total": 16,
-    "online": 16,
+    "total": 18,
+    "online": 18,
     "offline": 0,
-    "generated_at": "2026-12-25T16:32:24Z"
+    "generated_at": "2026-12-25T16:47:37Z"
   },
   "hubs": [
     {
@@ -246,12 +246,42 @@
       }
     },
     {
+      "name": "hub22",
+      "status": "ONLINE",
+      "online": true,
+      "provider": "Vultr",
+      "location": "Sao Paulo",
+      "city": "Sao Paulo",
+      "lat": null,
+      "lon": null,
+      "ookla": {
+        "download_mbps": null,
+        "upload_mbps": null,
+        "ping_ms": null
+      }
+    },
+    {
       "name": "hub23",
       "status": "ONLINE",
       "online": true,
       "provider": "AWS Lightsail",
       "location": "Mumbai",
       "city": "Mumbai",
+      "lat": null,
+      "lon": null,
+      "ookla": {
+        "download_mbps": null,
+        "upload_mbps": null,
+        "ping_ms": null
+      }
+    },
+    {
+      "name": "hub24",
+      "status": "ONLINE",
+      "online": true,
+      "provider": "Vultr",
+      "location": "Johannesburg",
+      "city": "Johannesburg",
       "lat": null,
       "lon": null,
       "ookla": {
