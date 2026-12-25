@@ -4,7 +4,7 @@
     "total": 12,
     "online": 12,
     "offline": 0,
-    "generated_at": "2026-12-25T18:19:28Z"
+    "generated_at": "2026-12-25T20:06:02Z"
   },
   "hubs": [
     {
@@ -17,9 +17,9 @@
       "lat": 59.33,
       "lon": 18.07,
       "ookla": {
-        "download_mbps": 1990.3,
-        "upload_mbps": 4035.6,
-        "ping_ms": 12.5,
+        "download_mbps": null,
+        "upload_mbps": null,
+        "ping_ms": null,
         "tested_at": "2026-12-25T01:45:30Z"
       }
     },
@@ -33,9 +33,9 @@
       "lat": 50.11,
       "lon": 8.68,
       "ookla": {
-        "download_mbps": 4722.0,
-        "upload_mbps": 4395.7,
-        "ping_ms": 14.24,
+        "download_mbps": null,
+        "upload_mbps": null,
+        "ping_ms": null,
         "tested_at": "2026-12-25T01:45:17Z"
       }
     },
@@ -49,9 +49,9 @@
       "lat": 38.95,
       "lon": -77.45,
       "ookla": {
-        "download_mbps": 2915.9,
-        "upload_mbps": 1274.0,
-        "ping_ms": 60.87,
+        "download_mbps": null,
+        "upload_mbps": null,
+        "ping_ms": null,
         "tested_at": "2026-12-25T01:45:32Z"
       }
     },
@@ -65,9 +65,9 @@
       "lat": 45.84,
       "lon": -119.7,
       "ookla": {
-        "download_mbps": 4548.0,
-        "upload_mbps": 836.6,
-        "ping_ms": 11.23,
+        "download_mbps": null,
+        "upload_mbps": null,
+        "ping_ms": null,
         "tested_at": "2026-12-25T01:45:31Z"
       }
     },
@@ -81,9 +81,9 @@
       "lat": 1.35,
       "lon": 103.82,
       "ookla": {
-        "download_mbps": 2681.4,
-        "upload_mbps": 3142.3,
-        "ping_ms": 17.3,
+        "download_mbps": null,
+        "upload_mbps": null,
+        "ping_ms": null,
         "tested_at": "2026-12-25T01:45:21Z"
       }
     },
@@ -97,9 +97,9 @@
       "lat": 60.17,
       "lon": 24.94,
       "ookla": {
-        "download_mbps": 933.6,
-        "upload_mbps": 160.9,
-        "ping_ms": 23.03,
+        "download_mbps": null,
+        "upload_mbps": null,
+        "ping_ms": null,
         "tested_at": "2026-12-25T01:45:25Z"
       }
     },
@@ -193,9 +193,10 @@
       "lat": 51.51,
       "lon": -0.13,
       "ookla": {
-        "download_mbps": null,
-        "upload_mbps": null,
-        "ping_ms": null
+        "download_mbps": 4333.0,
+        "upload_mbps": 8769.0,
+        "ping_ms": 15.0,
+        "tested_at": "2026-12-25T17:47:49Z"
       }
     }
   ]
