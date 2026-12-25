@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "summary": {
-    "total": 12,
-    "online": 12,
+    "total": 18,
+    "online": 18,
     "offline": 0,
-    "generated_at": "2026-12-24T23:19:58Z"
+    "generated_at": "2026-12-25T00:22:09Z"
   },
   "hubs": [
     {
@@ -197,6 +197,96 @@
         "upload_mbps": 241.7,
         "ping_ms": 0.34,
         "tested_at": "2026-12-24T23:09:27Z"
+      }
+    },
+    {
+      "name": "hub13",
+      "status": "ONLINE",
+      "online": true,
+      "provider": "AWS Lightsail",
+      "location": "Ireland",
+      "city": "Ireland",
+      "lat": null,
+      "lon": null,
+      "ookla": {
+        "download_mbps": null,
+        "upload_mbps": null,
+        "ping_ms": null
+      }
+    },
+    {
+      "name": "hub14",
+      "status": "ONLINE",
+      "online": true,
+      "provider": "AWS Lightsail",
+      "location": "Paris",
+      "city": "Paris",
+      "lat": 48.86,
+      "lon": 2.35,
+      "ookla": {
+        "download_mbps": null,
+        "upload_mbps": null,
+        "ping_ms": null
+      }
+    },
+    {
+      "name": "hub15",
+      "status": "ONLINE",
+      "online": true,
+      "provider": "OVHcloud Public Cloud",
+      "location": "Frankfurt",
+      "city": "Frankfurt",
+      "lat": 50.11,
+      "lon": 8.68,
+      "ookla": {
+        "download_mbps": null,
+        "upload_mbps": null,
+        "ping_ms": null
+      }
+    },
+    {
+      "name": "hub16",
+      "status": "ONLINE",
+      "online": true,
+      "provider": "OVHcloud Public Cloud",
+      "location": "Strasbourg",
+      "city": "Strasbourg",
+      "lat": 48.57,
+      "lon": 7.75,
+      "ookla": {
+        "download_mbps": null,
+        "upload_mbps": null,
+        "ping_ms": null
+      }
+    },
+    {
+      "name": "hub17",
+      "status": "ONLINE",
+      "online": true,
+      "provider": "OVHcloud Public Cloud",
+      "location": "Paris",
+      "city": "Paris",
+      "lat": 48.86,
+      "lon": 2.35,
+      "ookla": {
+        "download_mbps": null,
+        "upload_mbps": null,
+        "ping_ms": null
+      }
+    },
+    {
+      "name": "hub18",
+      "status": "ONLINE",
+      "online": true,
+      "provider": "OVHcloud Public Cloud",
+      "location": "Milan",
+      "city": "Milan",
+      "lat": 45.46,
+      "lon": 9.19,
+      "ookla": {
+        "download_mbps": null,
+        "upload_mbps": null,
+        "ping_ms": null
       }
     }
   ]
