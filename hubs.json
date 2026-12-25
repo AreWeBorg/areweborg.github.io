@@ -4,7 +4,7 @@
     "total": 19,
     "online": 19,
     "offline": 0,
-    "generated_at": "2026-12-25T01:47:59Z"
+    "generated_at": "2026-12-25T02:03:17Z"
   },
   "hubs": [
     {
@@ -177,10 +177,10 @@
       "lat": 52.23,
       "lon": 21.01,
       "ookla": {
-        "download_mbps": 5.2,
-        "upload_mbps": 64.6,
-        "ping_ms": 25.22,
-        "tested_at": "2026-12-25T01:45:36Z"
+        "download_mbps": 242.6,
+        "upload_mbps": 241.4,
+        "ping_ms": 29.07,
+        "tested_at": "2026-12-25T01:58:11Z"
       }
     },
     {
@@ -257,10 +257,10 @@
       "lat": 48.57,
       "lon": 7.75,
       "ookla": {
-        "download_mbps": 8.9,
-        "upload_mbps": 105.0,
-        "ping_ms": 10.66,
-        "tested_at": "2026-12-25T01:45:33Z"
+        "download_mbps": 253.8,
+        "upload_mbps": 244.8,
+        "ping_ms": 37.28,
+        "tested_at": "2026-12-25T01:58:41Z"
       }
     },
     {
