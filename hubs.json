@@ -4,7 +4,7 @@
     "total": 18,
     "online": 18,
     "offline": 0,
-    "generated_at": "2026-12-25T00:22:09Z"
+    "generated_at": "2026-12-25T00:24:59Z"
   },
   "hubs": [
     {
@@ -206,12 +206,13 @@
       "provider": "AWS Lightsail",
       "location": "Ireland",
       "city": "Ireland",
-      "lat": null,
-      "lon": null,
+      "lat": 53.35,
+      "lon": -6.26,
       "ookla": {
-        "download_mbps": null,
-        "upload_mbps": null,
-        "ping_ms": null
+        "download_mbps": 4791.8,
+        "upload_mbps": 2179.9,
+        "ping_ms": 0.76,
+        "tested_at": "2026-12-25T00:21:53Z"
       }
     },
     {
@@ -224,9 +225,10 @@
       "lat": 48.86,
       "lon": 2.35,
       "ookla": {
-        "download_mbps": null,
-        "upload_mbps": null,
-        "ping_ms": null
+        "download_mbps": 3035.6,
+        "upload_mbps": 4626.3,
+        "ping_ms": 1.04,
+        "tested_at": "2026-12-25T00:21:53Z"
       }
     },
     {
@@ -239,9 +241,10 @@
       "lat": 50.11,
       "lon": 8.68,
       "ookla": {
-        "download_mbps": null,
-        "upload_mbps": null,
-        "ping_ms": null
+        "download_mbps": 240.9,
+        "upload_mbps": 241.1,
+        "ping_ms": 10.8,
+        "tested_at": "2026-12-25T00:21:53Z"
       }
     },
     {
@@ -254,9 +257,10 @@
       "lat": 48.57,
       "lon": 7.75,
       "ookla": {
-        "download_mbps": null,
-        "upload_mbps": null,
-        "ping_ms": null
+        "download_mbps": 241.4,
+        "upload_mbps": 241.4,
+        "ping_ms": 6.96,
+        "tested_at": "2026-12-25T00:21:53Z"
       }
     },
     {
@@ -269,9 +273,10 @@
       "lat": 48.86,
       "lon": 2.35,
       "ookla": {
-        "download_mbps": null,
-        "upload_mbps": null,
-        "ping_ms": null
+        "download_mbps": 245.0,
+        "upload_mbps": 245.1,
+        "ping_ms": 1.32,
+        "tested_at": "2026-12-25T00:21:53Z"
       }
     },
     {
@@ -284,9 +289,10 @@
       "lat": 45.46,
       "lon": 9.19,
       "ookla": {
-        "download_mbps": null,
-        "upload_mbps": null,
-        "ping_ms": null
+        "download_mbps": 246.1,
+        "upload_mbps": 245.1,
+        "ping_ms": 1.4,
+        "tested_at": "2026-12-25T00:21:53Z"
       }
     }
   ]
