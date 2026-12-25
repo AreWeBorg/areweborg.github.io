@@ -2,9 +2,9 @@
   "schema": 1,
   "summary": {
     "total": 19,
-    "online": 18,
-    "offline": 1,
-    "generated_at": "2026-12-25T17:33:39Z"
+    "online": 19,
+    "offline": 0,
+    "generated_at": "2026-12-25T17:48:49Z"
   },
   "hubs": [
     {
@@ -297,8 +297,8 @@
     },
     {
       "name": "hub25",
-      "status": "OFFLINE",
-      "online": false,
+      "status": "ONLINE",
+      "online": true,
       "provider": "Vultr",
       "location": "London",
       "city": "London",
