@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "summary": {
-    "total": 12,
-    "online": 12,
+    "total": 13,
+    "online": 13,
     "offline": 0,
-    "generated_at": "2026-12-25T02:34:07Z"
+    "generated_at": "2026-12-25T09:07:16Z"
   },
   "hubs": [
     {
@@ -133,6 +133,22 @@
         "upload_mbps": 1514.4,
         "ping_ms": 10.64,
         "tested_at": "2026-12-25T01:45:23Z"
+      }
+    },
+    {
+      "name": "hub09",
+      "status": "ONLINE",
+      "online": true,
+      "provider": "Vultr",
+      "location": "Amsterdam",
+      "city": "Amsterdam",
+      "lat": 52.37,
+      "lon": 4.9,
+      "ookla": {
+        "download_mbps": 3148.9,
+        "upload_mbps": 6863.6,
+        "ping_ms": 11.16,
+        "tested_at": "2026-12-25T09:02:29Z"
       }
     },
     {
