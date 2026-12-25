@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "summary": {
-    "total": 19,
-    "online": 19,
+    "total": 12,
+    "online": 12,
     "offline": 0,
-    "generated_at": "2026-12-25T02:03:17Z"
+    "generated_at": "2026-12-25T02:34:07Z"
   },
   "hubs": [
     {
@@ -136,22 +136,6 @@
       }
     },
     {
-      "name": "hub09",
-      "status": "ONLINE",
-      "online": true,
-      "provider": "OVHcloud Public Cloud",
-      "location": "London",
-      "city": "London",
-      "lat": 51.51,
-      "lon": -0.13,
-      "ookla": {
-        "download_mbps": 241.1,
-        "upload_mbps": 241.1,
-        "ping_ms": 10.47,
-        "tested_at": "2026-12-25T01:45:12Z"
-      }
-    },
-    {
       "name": "hub10",
       "status": "ONLINE",
       "online": true,
@@ -165,38 +149,6 @@
         "upload_mbps": 1421.4,
         "ping_ms": 15.64,
         "tested_at": "2026-12-25T01:47:06Z"
-      }
-    },
-    {
-      "name": "hub11",
-      "status": "ONLINE",
-      "online": true,
-      "provider": "OVHcloud Public Cloud",
-      "location": "Warsaw",
-      "city": "Warsaw",
-      "lat": 52.23,
-      "lon": 21.01,
-      "ookla": {
-        "download_mbps": 242.6,
-        "upload_mbps": 241.4,
-        "ping_ms": 29.07,
-        "tested_at": "2026-12-25T01:58:11Z"
-      }
-    },
-    {
-      "name": "hub12",
-      "status": "ONLINE",
-      "online": true,
-      "provider": "OVHcloud Public Cloud",
-      "location": "Gravelines",
-      "city": "Gravelines",
-      "lat": 50.99,
-      "lon": 2.13,
-      "ookla": {
-        "download_mbps": 241.9,
-        "upload_mbps": 243.5,
-        "ping_ms": 5.37,
-        "tested_at": "2026-12-25T01:45:16Z"
       }
     },
     {
@@ -229,70 +181,6 @@
         "upload_mbps": 4052.4,
         "ping_ms": 12.49,
         "tested_at": "2026-12-25T01:45:20Z"
-      }
-    },
-    {
-      "name": "hub15",
-      "status": "ONLINE",
-      "online": true,
-      "provider": "OVHcloud Public Cloud",
-      "location": "Frankfurt",
-      "city": "Frankfurt",
-      "lat": 50.11,
-      "lon": 8.68,
-      "ookla": {
-        "download_mbps": 241.0,
-        "upload_mbps": 241.2,
-        "ping_ms": 10.56,
-        "tested_at": "2026-12-25T01:45:15Z"
-      }
-    },
-    {
-      "name": "hub16",
-      "status": "ONLINE",
-      "online": true,
-      "provider": "OVHcloud Public Cloud",
-      "location": "Strasbourg",
-      "city": "Strasbourg",
-      "lat": 48.57,
-      "lon": 7.75,
-      "ookla": {
-        "download_mbps": 253.8,
-        "upload_mbps": 244.8,
-        "ping_ms": 37.28,
-        "tested_at": "2026-12-25T01:58:41Z"
-      }
-    },
-    {
-      "name": "hub17",
-      "status": "ONLINE",
-      "online": true,
-      "provider": "OVHcloud Public Cloud",
-      "location": "Paris",
-      "city": "Paris",
-      "lat": 48.86,
-      "lon": 2.35,
-      "ookla": {
-        "download_mbps": 247.3,
-        "upload_mbps": 244.8,
-        "ping_ms": 31.39,
-        "tested_at": "2026-12-25T01:45:23Z"
-      }
-    },
-    {
-      "name": "hub18",
-      "status": "ONLINE",
-      "online": true,
-      "provider": "OVHcloud Public Cloud",
-      "location": "Milan",
-      "city": "Milan",
-      "lat": 45.46,
-      "lon": 9.19,
-      "ookla": {
-        "download_mbps": 245.6,
-        "upload_mbps": 244.5,
-        "ping_ms": 10.11,
-        "tested_at": "2026-12-25T01:45:17Z"
       }
     },
     {
