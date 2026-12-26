@@ -75,8 +75,8 @@
 
   const CAPTIONS = {
     artwork: "The screen is a targeting laser. The feed is a hive.",
-    assimilation: "Tap the glass. Watch the collective take the remaining pixels.",
-    manifesto: "Resistance was a setting. You left it on silent.",
+    convergence: "Tap the glass. Watch the lattice converge across the grid.",
+    manifesto: "The feed was a setting. You left it on silent.",
     monitor: "VIC-II reports: phosphor stable. Identity optional.",
   };
 
@@ -94,7 +94,7 @@
     "NOW IT SPEAKS IN BADGES",
     "AND UNREAD COUNTS.",
     "",
-    "ASSIMILATION BY CONVENIENCE.",
+    "CONVERGENCE BY CONVENIENCE.",
     "NO DRILL. NO SURGERY.",
     "ONLY THE NEXT REFRESH.",
     "",
@@ -103,7 +103,7 @@
   ];
 
   const SCROLL =
-    "    ARE WE BORG?  ***  THE FEED ASSIMILATES  ***  YOUR FACE IS LIT BY THE SAME LIGHT THAT TARGETS YOU  ***  HIVE MIND / SOCIAL GRAPH  ***  RESISTANCE IS FUTILE  ***  OR MERELY INCONVENIENT  ***  SCROLL  ***  OBEY  ***  REFRESH  ***  THE CUBE FITS IN A POCKET  ***  ";
+    "    ARE WE BORG?  ***  THE FEED CONVERGES  ***  YOUR FACE IS LIT BY THE SAME LIGHT THAT TARGETS YOU  ***  HIVE MIND / SOCIAL GRAPH  ***  THE SIGNAL IS EVERYWHERE  ***  OR MERELY INCONVENIENT  ***  SCROLL  ***  OBEY  ***  REFRESH  ***  THE CUBE FITS IN A POCKET  ***  ";
 
   const MONITOR_LINES = [
     "**** AREWEBORG MONITOR ****",
@@ -122,7 +122,7 @@
     "VOICE3  NOISE",
     "",
     "PRG  AREWEBORG   LOAD *,8,1",
-    "STATUS  ASSIMILATING",
+    "STATUS  CONVERGING",
   ];
 
   let audio = null;
@@ -639,7 +639,7 @@
     drawStars(t, 0.35);
     rasterBars(t);
     rotateCube(t);
-    // distant assimilation lattice
+    // distant convergence lattice
     for (let y = 24; y < 170; y += 10) {
       for (let x = 200; x < 310; x += 10) {
         if (((x + y + t) / 10 | 0) % 3 === 0) pset(x, y, 11);
@@ -651,7 +651,7 @@
     drawScroller(t);
   }
 
-  function drawAssimilation(t) {
+  function drawConvergence(t) {
     fill(0);
     drawStars(t, 0.2);
     const nodes = [];
@@ -727,7 +727,7 @@
     for (let i = 0; i < 16; i++) {
       rect(24 + i * 16, 168, 14, 12, i);
     }
-    if (((t / 20) | 0) % 2 === 0) blitText("_", 24 + textWidth("STATUS  ASSIMILATING"), 18 + 16 * 8, 14);
+    if (((t / 20) | 0) % 2 === 0) blitText("_", 24 + textWidth("STATUS  CONVERGING"), 18 + 16 * 8, 14);
   }
 
   function bootFullText() {
@@ -939,8 +939,8 @@
       }
     } else if (state.mode === "artwork") {
       drawArtwork(state.t);
-    } else if (state.mode === "assimilation") {
-      drawAssimilation(state.t);
+    } else if (state.mode === "convergence") {
+      drawConvergence(state.t);
     } else if (state.mode === "manifesto") {
       drawManifesto(state.t);
     } else {
@@ -972,7 +972,7 @@
   canvas.addEventListener("pointerdown", pulseAt);
   window.addEventListener("keydown", (e) => {
     if (e.key === "F1") { e.preventDefault(); setMode("artwork"); }
-    if (e.key === "F3") { e.preventDefault(); setMode("assimilation"); }
+    if (e.key === "F3") { e.preventDefault(); setMode("convergence"); }
     if (e.key === "F5") { e.preventDefault(); setMode("manifesto"); }
     if (e.key === "F7") { e.preventDefault(); setMode("monitor"); }
     if (e.key === "Escape" || e.key === " ") {

@@ -8,10 +8,9 @@
   },
   "hubs": [
     {
-      "name": "hub01",
+      "name": "relay-01",
       "status": "ONLINE",
       "online": true,
-      "provider": "AWS Lightsail",
       "location": "Stockholm",
       "city": "Stockholm",
       "lat": 59.33,
@@ -24,10 +23,9 @@
       }
     },
     {
-      "name": "hub02",
+      "name": "relay-02",
       "status": "ONLINE",
       "online": true,
-      "provider": "AWS Lightsail",
       "location": "Frankfurt",
       "city": "Frankfurt",
       "lat": 50.11,
@@ -40,10 +38,9 @@
       }
     },
     {
-      "name": "hub03",
+      "name": "relay-03",
       "status": "ONLINE",
       "online": true,
-      "provider": "AWS Lightsail",
       "location": "Virginia",
       "city": "Virginia",
       "lat": 38.95,
@@ -56,10 +53,9 @@
       }
     },
     {
-      "name": "hub05",
+      "name": "relay-04",
       "status": "ONLINE",
       "online": true,
-      "provider": "AWS Lightsail",
       "location": "Singapore",
       "city": "Singapore",
       "lat": 1.35,
@@ -72,10 +68,9 @@
       }
     },
     {
-      "name": "hub07",
+      "name": "relay-05",
       "status": "ONLINE",
       "online": true,
-      "provider": "Hetzner Cloud",
       "location": "Helsinki",
       "city": "Helsinki",
       "lat": 60.17,
@@ -88,10 +83,9 @@
       }
     },
     {
-      "name": "hub25",
+      "name": "relay-06",
       "status": "ONLINE",
       "online": true,
-      "provider": "Vultr",
       "location": "London",
       "city": "London",
       "lat": 51.51,

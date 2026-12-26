@@ -12,7 +12,7 @@
   },
   "minds": [
     {
-      "id": "mind01",
+      "id": "node-01",
       "vcpu": 2,
       "ramGib": 7.8,
       "gpu": null,
@@ -34,7 +34,7 @@
       "tags": ["net"]
     },
     {
-      "id": "mind02",
+      "id": "node-02",
       "vcpu": 2,
       "ramGib": 7.8,
       "gpu": null,
@@ -56,7 +56,7 @@
       "tags": ["net"]
     },
     {
-      "id": "mind03",
+      "id": "node-03",
       "vcpu": 4,
       "ramGib": 15.3,
       "gpu": null,
@@ -78,7 +78,7 @@
       "tags": ["cpu", "ram", "iops", "net"]
     },
     {
-      "id": "mind04",
+      "id": "node-04",
       "vcpu": 2,
       "ramGib": 2.0,
       "gpu": "1x 15.7 GB",
@@ -101,7 +101,7 @@
       "tags": ["cpu", "gpu", "net"]
     },
     {
-      "id": "mind05",
+      "id": "node-05",
       "vcpu": 4,
       "ramGib": 31.3,
       "gpu": "2x 15.6 GB",
@@ -123,7 +123,7 @@
       "tags": ["ram", "gpu", "iops", "net"]
     },
     {
-      "id": "mind06",
+      "id": "node-06",
       "vcpu": 2,
       "ramGib": 7.8,
       "gpu": null,
@@ -145,7 +145,7 @@
       "tags": ["net"]
     },
     {
-      "id": "mind07",
+      "id": "node-07",
       "vcpu": 16,
       "ramGib": 31.9,
       "gpu": "1x 16.0 GB",

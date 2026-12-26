@@ -36,12 +36,12 @@
   ];
 
   var LABEL_OFFSETS = {
-    hub01: { dx: -8, dy: -9, anchor: "end" },
-    hub02: { dx: 9, dy: 10, anchor: "start" },
-    hub03: { dx: 10, dy: 4, anchor: "start" },
-    hub05: { dx: 10, dy: 4, anchor: "start" },
-    hub07: { dx: 10, dy: -5, anchor: "start" },
-    hub25: { dx: -10, dy: 4, anchor: "end" }
+    "relay-01": { dx: -8, dy: -9, anchor: "end" },
+    "relay-02": { dx: 9, dy: 10, anchor: "start" },
+    "relay-03": { dx: 10, dy: 4, anchor: "start" },
+    "relay-04": { dx: 10, dy: 4, anchor: "start" },
+    "relay-05": { dx: 10, dy: -5, anchor: "start" },
+    "relay-06": { dx: -10, dy: 4, anchor: "end" }
   };
 
   function projX(lon) {
@@ -143,8 +143,6 @@
             return (va - vb) * sortDir;
           case "city":
             return String(a.city || "").localeCompare(String(b.city || "")) * sortDir;
-          case "provider":
-            return String(a.provider || "").localeCompare(String(b.provider || "")) * sortDir;
           case "down":
             va = sa.download_mbps != null ? sa.download_mbps : -1;
             vb = sb.download_mbps != null ? sb.download_mbps : -1;
@@ -229,7 +227,7 @@
       cardEl.innerHTML =
         '<div class="hub-card-grid">' +
           '<div><div class="hub-card-title">' + h.name.toUpperCase() + ' ' + statusPill + '</div>' +
-          '<div class="hub-card-sub">' + (h.city || h.location || "—") + ' · ' + (h.provider || "—") + '</div></div>' +
+          '<div class="hub-card-sub">' + (h.city || h.location || "—") + '</div></div>' +
           '<div><span class="hub-metric-label">iperf3 DOWN</span><span class="hub-metric-val emerald">' + fmtMbps(s.download_mbps) + '</span></div>' +
           '<div><span class="hub-metric-label">iperf3 UP</span><span class="hub-metric-val cyan">' + fmtMbps(s.upload_mbps) + '</span></div>' +
           '<div><span class="hub-metric-label">WAN PING</span><span class="hub-metric-val">' + fmtPing(s.ping_ms) + '</span></div>' +
@@ -359,7 +357,6 @@
           '<td class="cell-id">' + h.name.toUpperCase() + '</td>' +
           '<td>' + (h.online ? '<span class="pill pill-on">ONLINE</span>' : '<span class="pill pill-off">OFFLINE</span>') + '</td>' +
           '<td>' + (h.city || h.location || "—") + '</td>' +
-          '<td class="cell-muted">' + (h.provider || "—") + '</td>' +
           '<td class="cell-num"><span class="bar-cell"><span>' + fmtNum(s.download_mbps, 1) + '</span><span class="bar-track"><span class="bar-fill" style="width:' + dPct + '%"></span></span></span></td>' +
           '<td class="cell-num"><span class="bar-cell"><span>' + fmtNum(s.upload_mbps, 1) + '</span><span class="bar-track"><span class="bar-fill cyan" style="width:' + uPct + '%"></span></span></span></td>' +
           '<td class="cell-num">' + fmtNum(s.ping_ms, 2) + '</td>' +
