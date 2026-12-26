@@ -4,7 +4,7 @@
     "total": 6,
     "online": 6,
     "offline": 0,
-    "generated_at": "2026-12-25T21:07:33Z"
+    "generated_at": "2026-12-26T12:41:49Z"
   },
   "hubs": [
     {
@@ -16,10 +16,10 @@
       "lat": 59.33,
       "lon": 18.07,
       "iperf3": {
-        "download_mbps": 3289.9,
-        "upload_mbps": 3619.3,
-        "ping_ms": 22.36,
-        "tested_at": "2026-12-25T20:59:03Z"
+        "download_mbps": 3594.9,
+        "upload_mbps": 3367.8,
+        "ping_ms": 22.82,
+        "tested_at": "2026-12-26T12:31:51Z"
       }
     },
     {
@@ -31,10 +31,10 @@
       "lat": 50.11,
       "lon": 8.68,
       "iperf3": {
-        "download_mbps": 3864.9,
-        "upload_mbps": 2246,
-        "ping_ms": 10.11,
-        "tested_at": "2026-12-25T20:59:38Z"
+        "download_mbps": 4330.4,
+        "upload_mbps": 4070.1,
+        "ping_ms": 10.13,
+        "tested_at": "2026-12-26T12:31:51Z"
       }
     },
     {
@@ -46,10 +46,10 @@
       "lat": 38.95,
       "lon": -77.45,
       "iperf3": {
-        "download_mbps": 3008.5,
-        "upload_mbps": 3006.6,
-        "ping_ms": 13.84,
-        "tested_at": "2026-12-25T21:00:15Z"
+        "download_mbps": 2448.4,
+        "upload_mbps": 4074.7,
+        "ping_ms": 13.63,
+        "tested_at": "2026-12-26T12:31:51Z"
       }
     },
     {
@@ -76,10 +76,10 @@
       "lat": 60.17,
       "lon": 24.94,
       "iperf3": {
-        "download_mbps": 4728.7,
-        "upload_mbps": 3441,
-        "ping_ms": 26.27,
-        "tested_at": "2026-12-25T21:02:19Z"
+        "download_mbps": 4499.5,
+        "upload_mbps": 2218.1,
+        "ping_ms": 20.41,
+        "tested_at": "2026-12-26T12:31:51Z"
       }
     },
     {
@@ -91,10 +91,10 @@
       "lat": 51.51,
       "lon": -0.13,
       "iperf3": {
-        "download_mbps": 4333,
-        "upload_mbps": 8769,
-        "ping_ms": 15,
-        "tested_at": "2026-12-25T17:47:49Z"
+        "download_mbps": 5776.7,
+        "upload_mbps": 7999.2,
+        "ping_ms": 14.85,
+        "tested_at": "2026-12-26T12:31:51Z"
       }
     }
   ]
