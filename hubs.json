@@ -4,7 +4,7 @@
     "total": 6,
     "online": 6,
     "offline": 0,
-    "generated_at": "2026-12-27T14:05:55Z"
+    "generated_at": "2026-12-27T14:51:41Z"
   },
   "hubs": [
     {
@@ -16,10 +16,10 @@
       "lat": 59.33,
       "lon": 18.07,
       "iperf3": {
-        "download_mbps": 2951.5,
-        "upload_mbps": 3502.2,
-        "ping_ms": 22.38,
-        "tested_at": "2026-12-27T14:03:08Z"
+        "download_mbps": 3296.4,
+        "upload_mbps": 3541.2,
+        "ping_ms": 22.33,
+        "tested_at": "2026-12-27T14:50:14Z"
       }
     },
     {
@@ -31,10 +31,10 @@
       "lat": 50.11,
       "lon": 8.68,
       "iperf3": {
-        "download_mbps": 3872.4,
-        "upload_mbps": 4319.9,
-        "ping_ms": 10.02,
-        "tested_at": "2026-12-27T14:03:08Z"
+        "download_mbps": 4280.4,
+        "upload_mbps": 3815.7,
+        "ping_ms": 10.03,
+        "tested_at": "2026-12-27T14:50:14Z"
       }
     },
     {
@@ -46,10 +46,10 @@
       "lat": 38.95,
       "lon": -77.45,
       "iperf3": {
-        "download_mbps": 2428.5,
-        "upload_mbps": 3814.4,
-        "ping_ms": 13.89,
-        "tested_at": "2026-12-27T14:03:09Z"
+        "download_mbps": 2357.6,
+        "upload_mbps": 3972.5,
+        "ping_ms": 13.81,
+        "tested_at": "2026-12-27T14:50:14Z"
       }
     },
     {
@@ -76,10 +76,10 @@
       "lat": 60.17,
       "lon": 24.94,
       "iperf3": {
-        "download_mbps": 4194.7,
-        "upload_mbps": 444.0,
-        "ping_ms": 20.52,
-        "tested_at": "2026-12-27T14:03:10Z"
+        "download_mbps": 1846.6,
+        "upload_mbps": 3770.1,
+        "ping_ms": 20.5,
+        "tested_at": "2026-12-27T14:50:15Z"
       }
     },
     {
@@ -91,10 +91,10 @@
       "lat": 51.51,
       "lon": -0.13,
       "iperf3": {
-        "download_mbps": 4315.0,
-        "upload_mbps": 801.2,
-        "ping_ms": 15.05,
-        "tested_at": "2026-12-27T14:03:10Z"
+        "download_mbps": 4095.8,
+        "upload_mbps": 506.4,
+        "ping_ms": 15.37,
+        "tested_at": "2026-12-27T14:50:15Z"
       }
     }
   ]
