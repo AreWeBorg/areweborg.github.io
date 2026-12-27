@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "summary": {
-    "total": 6,
+    "total": 7,
     "online": 6,
-    "offline": 0,
-    "generated_at": "2026-12-27T19:13:09Z"
+    "offline": 1,
+    "generated_at": "2026-12-27T21:00:19Z"
   },
   "hubs": [
     {
@@ -95,6 +95,20 @@
         "upload_mbps": 7999.9,
         "ping_ms": 10.62,
         "tested_at": "2026-12-27T18:59:49Z"
+      }
+    },
+    {
+      "name": "relay-07",
+      "status": "OFFLINE",
+      "online": false,
+      "location": "ewr",
+      "city": "ewr",
+      "lat": null,
+      "lon": null,
+      "iperf3": {
+        "download_mbps": null,
+        "upload_mbps": null,
+        "ping_ms": null
       }
     }
   ]
