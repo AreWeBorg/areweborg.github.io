@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "summary": {
-    "total": 7,
+    "total": 8,
     "online": 6,
-    "offline": 1,
-    "generated_at": "2026-12-27T21:00:19Z"
+    "offline": 2,
+    "generated_at": "2026-12-27T21:30:49Z"
   },
   "hubs": [
     {
@@ -101,10 +101,24 @@
       "name": "relay-07",
       "status": "OFFLINE",
       "online": false,
-      "location": "ewr",
-      "city": "ewr",
+      "location": "New Jersey",
+      "city": "New Jersey",
       "lat": null,
       "lon": null,
+      "iperf3": {
+        "download_mbps": null,
+        "upload_mbps": null,
+        "ping_ms": null
+      }
+    },
+    {
+      "name": "relay-08",
+      "status": "OFFLINE",
+      "online": false,
+      "location": "Tokyo",
+      "city": "Tokyo",
+      "lat": 35.68,
+      "lon": 139.65,
       "iperf3": {
         "download_mbps": null,
         "upload_mbps": null,
