@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "summary": {
-    "total": 9,
-    "online": 9,
+    "total": 8,
+    "online": 8,
     "offline": 0,
-    "generated_at": "2026-12-28T21:28:29Z"
+    "generated_at": "2026-12-28T21:43:39Z"
   },
   "hubs": [
     {
@@ -101,21 +101,6 @@
       "name": "relay-07",
       "status": "ONLINE",
       "online": true,
-      "location": "New Jersey",
-      "city": "New Jersey",
-      "lat": 40.7357,
-      "lon": -74.1724,
-      "iperf3": {
-        "download_mbps": 4171.0,
-        "upload_mbps": 6836.6,
-        "ping_ms": 18.88,
-        "tested_at": "2026-12-28T18:21:08Z"
-      }
-    },
-    {
-      "name": "relay-08",
-      "status": "ONLINE",
-      "online": true,
       "location": "Tokyo",
       "city": "Tokyo",
       "lat": 35.68,
@@ -128,11 +113,11 @@
       }
     },
     {
-      "name": "relay-09",
+      "name": "relay-08",
       "status": "ONLINE",
       "online": true,
-      "location": "sea",
-      "city": "sea",
+      "location": "Seattle",
+      "city": "Seattle",
       "lat": null,
       "lon": null,
       "iperf3": {
