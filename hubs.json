@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "summary": {
-    "total": 8,
-    "online": 8,
+    "total": 9,
+    "online": 9,
     "offline": 0,
-    "generated_at": "2026-12-28T19:56:22Z"
+    "generated_at": "2026-12-28T20:57:49Z"
   },
   "hubs": [
     {
@@ -125,6 +125,20 @@
         "upload_mbps": 3065.9,
         "ping_ms": 32.26,
         "tested_at": "2026-12-28T18:21:08Z"
+      }
+    },
+    {
+      "name": "relay-09",
+      "status": "ONLINE",
+      "online": true,
+      "location": "sea",
+      "city": "sea",
+      "lat": null,
+      "lon": null,
+      "iperf3": {
+        "download_mbps": null,
+        "upload_mbps": null,
+        "ping_ms": null
       }
     }
   ]
