@@ -4,7 +4,7 @@
     "total": 8,
     "online": 8,
     "offline": 0,
-    "generated_at": "2026-12-28T21:43:39Z"
+    "generated_at": "2026-12-28T21:47:56Z"
   },
   "hubs": [
     {
@@ -118,8 +118,8 @@
       "online": true,
       "location": "Seattle",
       "city": "Seattle",
-      "lat": null,
-      "lon": null,
+      "lat": 47.6062,
+      "lon": -122.3321,
       "iperf3": {
         "download_mbps": 4933.8,
         "upload_mbps": 5164.4,
