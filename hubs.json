@@ -4,7 +4,7 @@
     "total": 8,
     "online": 8,
     "offline": 0,
-    "generated_at": "2026-12-28T18:34:19Z"
+    "generated_at": "2026-12-28T19:56:22Z"
   },
   "hubs": [
     {
@@ -103,8 +103,8 @@
       "online": true,
       "location": "New Jersey",
       "city": "New Jersey",
-      "lat": null,
-      "lon": null,
+      "lat": 40.7357,
+      "lon": -74.1724,
       "iperf3": {
         "download_mbps": 4171.0,
         "upload_mbps": 6836.6,
