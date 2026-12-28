@@ -4,7 +4,7 @@
     "total": 8,
     "online": 8,
     "offline": 0,
-    "generated_at": "2026-12-28T21:47:56Z"
+    "generated_at": "2026-12-28T22:54:16Z"
   },
   "hubs": [
     {
@@ -16,10 +16,10 @@
       "lat": 59.33,
       "lon": 18.07,
       "iperf3": {
-        "download_mbps": 3350.5,
-        "upload_mbps": 2898.3,
-        "ping_ms": 22.31,
-        "tested_at": "2026-12-28T08:32:21Z"
+        "download_mbps": 3183.5,
+        "upload_mbps": 3862.6,
+        "ping_ms": 22.29,
+        "tested_at": "2026-12-28T22:24:52Z"
       }
     },
     {
@@ -31,10 +31,10 @@
       "lat": 50.11,
       "lon": 8.68,
       "iperf3": {
-        "download_mbps": 3916.7,
-        "upload_mbps": 4686.1,
-        "ping_ms": 10.03,
-        "tested_at": "2026-12-28T08:32:21Z"
+        "download_mbps": 4074.0,
+        "upload_mbps": 4176.7,
+        "ping_ms": 10.11,
+        "tested_at": "2026-12-28T22:24:41Z"
       }
     },
     {
@@ -46,10 +46,10 @@
       "lat": 38.95,
       "lon": -77.45,
       "iperf3": {
-        "download_mbps": 2378.4,
-        "upload_mbps": 2412.7,
-        "ping_ms": 13.82,
-        "tested_at": "2026-12-28T08:32:22Z"
+        "download_mbps": 2692.0,
+        "upload_mbps": 3316.4,
+        "ping_ms": 13.87,
+        "tested_at": "2026-12-28T22:24:42Z"
       }
     },
     {
@@ -61,10 +61,10 @@
       "lat": 1.35,
       "lon": 103.82,
       "iperf3": {
-        "download_mbps": 1947.4,
-        "upload_mbps": 1909.3,
-        "ping_ms": 33.02,
-        "tested_at": "2026-12-28T08:32:22Z"
+        "download_mbps": 1835.1,
+        "upload_mbps": 1787.2,
+        "ping_ms": 33.05,
+        "tested_at": "2026-12-28T22:27:37Z"
       }
     },
     {
@@ -76,10 +76,10 @@
       "lat": 60.17,
       "lon": 24.94,
       "iperf3": {
-        "download_mbps": 3530.0,
-        "upload_mbps": 3289.6,
-        "ping_ms": 23.99,
-        "tested_at": "2026-12-28T08:32:23Z"
+        "download_mbps": 4942.8,
+        "upload_mbps": 1756.6,
+        "ping_ms": 20.47,
+        "tested_at": "2026-12-28T22:26:59Z"
       }
     },
     {
@@ -91,10 +91,10 @@
       "lat": 51.51,
       "lon": -0.13,
       "iperf3": {
-        "download_mbps": 4956.1,
-        "upload_mbps": 1706.3,
-        "ping_ms": 15.11,
-        "tested_at": "2026-12-28T08:32:23Z"
+        "download_mbps": 6821.6,
+        "upload_mbps": 2753.0,
+        "ping_ms": 11.83,
+        "tested_at": "2026-12-28T22:24:54Z"
       }
     },
     {
@@ -106,10 +106,10 @@
       "lat": 35.68,
       "lon": 139.65,
       "iperf3": {
-        "download_mbps": 431.3,
-        "upload_mbps": 3065.9,
-        "ping_ms": 32.26,
-        "tested_at": "2026-12-28T18:21:08Z"
+        "download_mbps": 478.6,
+        "upload_mbps": 3043.5,
+        "ping_ms": 32.17,
+        "tested_at": "2026-12-28T22:29:38Z"
       }
     },
     {
@@ -121,10 +121,10 @@
       "lat": 47.6062,
       "lon": -122.3321,
       "iperf3": {
-        "download_mbps": 4933.8,
-        "upload_mbps": 5164.4,
-        "ping_ms": 19.26,
-        "tested_at": "2026-12-28T21:24:24Z"
+        "download_mbps": 5070.8,
+        "upload_mbps": 5401.8,
+        "ping_ms": 18.65,
+        "tested_at": "2026-12-28T22:24:44Z"
       }
     }
   ]
