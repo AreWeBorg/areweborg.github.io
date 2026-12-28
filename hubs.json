@@ -4,7 +4,7 @@
     "total": 8,
     "online": 8,
     "offline": 0,
-    "generated_at": "2026-12-28T08:45:20Z"
+    "generated_at": "2026-12-28T18:34:19Z"
   },
   "hubs": [
     {
@@ -109,7 +109,7 @@
         "download_mbps": 4171.0,
         "upload_mbps": 6836.6,
         "ping_ms": 18.88,
-        "tested_at": "2026-12-28T08:32:24Z"
+        "tested_at": "2026-12-28T18:21:08Z"
       }
     },
     {
@@ -124,7 +124,7 @@
         "download_mbps": 431.3,
         "upload_mbps": 3065.9,
         "ping_ms": 32.26,
-        "tested_at": "2026-12-28T08:32:24Z"
+        "tested_at": "2026-12-28T18:21:08Z"
       }
     }
   ]
