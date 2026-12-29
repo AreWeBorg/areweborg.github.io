@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "summary": {
-    "total": 8,
-    "online": 8,
+    "total": 7,
+    "online": 7,
     "offline": 0,
-    "generated_at": "2026-12-28T22:54:16Z"
+    "generated_at": "2026-12-29T20:08:31Z"
   },
   "hubs": [
     {
@@ -110,21 +110,6 @@
         "upload_mbps": 3043.5,
         "ping_ms": 32.17,
         "tested_at": "2026-12-28T22:29:38Z"
-      }
-    },
-    {
-      "name": "relay-08",
-      "status": "ONLINE",
-      "online": true,
-      "location": "Seattle",
-      "city": "Seattle",
-      "lat": 47.6062,
-      "lon": -122.3321,
-      "iperf3": {
-        "download_mbps": 5070.8,
-        "upload_mbps": 5401.8,
-        "ping_ms": 18.65,
-        "tested_at": "2026-12-28T22:24:44Z"
       }
     }
   ]
