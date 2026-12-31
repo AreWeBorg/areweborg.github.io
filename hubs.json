@@ -4,7 +4,7 @@
     "total": 8,
     "online": 8,
     "offline": 0,
-    "generated_at": "2026-12-31T22:28:40Z"
+    "generated_at": "2026-12-31T22:58:58Z"
   },
   "hubs": [
     {
@@ -16,9 +16,10 @@
       "lat": 59.33,
       "lon": 18.07,
       "iperf3": {
-        "download_mbps": null,
-        "upload_mbps": null,
-        "ping_ms": null
+        "download_mbps": 3628.8,
+        "upload_mbps": 4369.8,
+        "ping_ms": 14.63,
+        "tested_at": "2026-12-31T22:50:59Z"
       }
     },
     {
