@@ -2,9 +2,9 @@
   "schema": 1,
   "summary": {
     "total": 8,
-    "online": 8,
-    "offline": 0,
-    "generated_at": "2026-12-31T16:05:33Z"
+    "online": 7,
+    "offline": 1,
+    "generated_at": "2026-12-31T16:21:09Z"
   },
   "hubs": [
     {
@@ -39,17 +39,16 @@
     },
     {
       "name": "relay-03",
-      "status": "ONLINE",
-      "online": true,
+      "status": "OFFLINE",
+      "online": false,
       "location": "Virginia",
       "city": "Virginia",
       "lat": 38.95,
       "lon": -77.45,
       "iperf3": {
-        "download_mbps": 2692.0,
-        "upload_mbps": 3316.4,
-        "ping_ms": 13.87,
-        "tested_at": "2026-12-28T22:24:42Z"
+        "download_mbps": null,
+        "upload_mbps": null,
+        "ping_ms": null
       }
     },
     {
