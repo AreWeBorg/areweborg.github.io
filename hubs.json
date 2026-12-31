@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "summary": {
-    "total": 7,
-    "online": 7,
+    "total": 8,
+    "online": 8,
     "offline": 0,
-    "generated_at": "2026-12-31T18:38:59Z"
+    "generated_at": "2026-12-31T18:54:19Z"
   },
   "hubs": [
     {
@@ -86,6 +86,20 @@
       "name": "relay-06",
       "status": "ONLINE",
       "online": true,
+      "location": "lhr",
+      "city": "lhr",
+      "lat": null,
+      "lon": null,
+      "iperf3": {
+        "download_mbps": null,
+        "upload_mbps": null,
+        "ping_ms": null
+      }
+    },
+    {
+      "name": "relay-07",
+      "status": "ONLINE",
+      "online": true,
       "location": "nrt",
       "city": "nrt",
       "lat": 35.68,
@@ -98,7 +112,7 @@
       }
     },
     {
-      "name": "relay-07",
+      "name": "relay-08",
       "status": "ONLINE",
       "online": true,
       "location": "sea",
