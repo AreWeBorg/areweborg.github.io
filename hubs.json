@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "summary": {
-    "total": 7,
+    "total": 8,
     "online": 7,
-    "offline": 0,
-    "generated_at": "2026-12-31T14:49:35Z"
+    "offline": 1,
+    "generated_at": "2026-12-31T15:04:45Z"
   },
   "hubs": [
     {
@@ -99,6 +99,20 @@
     },
     {
       "name": "relay-07",
+      "status": "OFFLINE",
+      "online": false,
+      "location": "nrt",
+      "city": "nrt",
+      "lat": 35.68,
+      "lon": 139.65,
+      "iperf3": {
+        "download_mbps": null,
+        "upload_mbps": null,
+        "ping_ms": null
+      }
+    },
+    {
+      "name": "relay-08",
       "status": "ONLINE",
       "online": true,
       "location": "sea",
