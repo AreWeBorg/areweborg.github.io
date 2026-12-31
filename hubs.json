@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "summary": {
-    "total": 8,
-    "online": 8,
+    "total": 7,
+    "online": 7,
     "offline": 0,
-    "generated_at": "2026-12-31T14:03:19Z"
+    "generated_at": "2026-12-31T14:49:35Z"
   },
   "hubs": [
     {
@@ -99,21 +99,6 @@
     },
     {
       "name": "relay-07",
-      "status": "ONLINE",
-      "online": true,
-      "location": "Tokyo",
-      "city": "Tokyo",
-      "lat": 35.68,
-      "lon": 139.65,
-      "iperf3": {
-        "download_mbps": 478.6,
-        "upload_mbps": 3043.5,
-        "ping_ms": 32.17,
-        "tested_at": "2026-12-28T22:29:38Z"
-      }
-    },
-    {
-      "name": "relay-08",
       "status": "ONLINE",
       "online": true,
       "location": "sea",
