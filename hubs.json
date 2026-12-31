@@ -2,9 +2,9 @@
   "schema": 1,
   "summary": {
     "total": 8,
-    "online": 8,
-    "offline": 0,
-    "generated_at": "2026-12-31T18:54:19Z"
+    "online": 7,
+    "offline": 1,
+    "generated_at": "2026-12-31T19:09:49Z"
   },
   "hubs": [
     {
@@ -84,8 +84,8 @@
     },
     {
       "name": "relay-06",
-      "status": "ONLINE",
-      "online": true,
+      "status": "OFFLINE",
+      "online": false,
       "location": "lhr",
       "city": "lhr",
       "lat": null,
