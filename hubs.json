@@ -2,9 +2,9 @@
   "schema": 1,
   "summary": {
     "total": 9,
-    "online": 8,
-    "offline": 1,
-    "generated_at": "2027-01-01T03:50:02Z"
+    "online": 9,
+    "offline": 0,
+    "generated_at": "2027-01-01T04:05:11Z"
   },
   "hubs": [
     {
@@ -129,8 +129,8 @@
     },
     {
       "name": "relay-09",
-      "status": "OFFLINE",
-      "online": false,
+      "status": "ONLINE",
+      "online": true,
       "location": "Falkenstein",
       "city": "Falkenstein",
       "lat": 50.48,
