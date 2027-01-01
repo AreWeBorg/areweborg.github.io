@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "summary": {
-    "total": 8,
+    "total": 9,
     "online": 8,
-    "offline": 0,
-    "generated_at": "2027-01-01T01:32:20Z"
+    "offline": 1,
+    "generated_at": "2027-01-01T03:50:02Z"
   },
   "hubs": [
     {
@@ -125,6 +125,20 @@
         "upload_mbps": 5359.4,
         "ping_ms": 19.02,
         "tested_at": "2026-12-30T09:02:09Z"
+      }
+    },
+    {
+      "name": "relay-09",
+      "status": "OFFLINE",
+      "online": false,
+      "location": "Falkenstein",
+      "city": "Falkenstein",
+      "lat": 50.48,
+      "lon": 12.37,
+      "iperf3": {
+        "download_mbps": null,
+        "upload_mbps": null,
+        "ping_ms": null
       }
     }
   ]
